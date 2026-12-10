@@ -76,19 +76,625 @@ h2{font-size:1.1rem;margin:26px 0 4px;padding-bottom:6px;border-bottom:2px solid
 <div id="pracView" class="hide"></div>
 </main>
 <script>
-const V={en:[{"title": "Parte 1: Greetings and Polite Expressions", "ins": "Include accent marks and ¿ ¡ marks.", "passage": null, "qs": [{"n": 1, "p": "Cómo se dice en español: Good morning.", "a": ["Buenos días"], "k": "Buenos días", "t": "s"}, {"n": 2, "p": "Cómo se dice en español: Good afternoon.", "a": ["Buenas tardes"], "k": "Buenas tardes", "t": "s"}, {"n": 3, "p": "Cómo se dice en español: Good night.", "a": ["Buenas noches"], "k": "Buenas noches", "t": "s"}, {"n": 4, "p": "Cómo se dice en español: See you later.", "a": ["Hasta luego"], "k": "Hasta luego", "t": "s"}, {"n": 5, "p": "Cómo se dice en español: Please.", "a": ["Por favor"], "k": "Por favor", "t": "s"}, {"n": 6, "p": "Cómo se dice en español: Thank you.", "a": ["Gracias"], "k": "Gracias", "t": "s"}, {"n": 7, "p": "Cómo se dice en español: You’re welcome.", "a": ["De nada"], "k": "De nada", "t": "s"}, {"n": 8, "p": "Cómo se dice en español: What is your name? (formal, to a teacher)", "a": ["¿Cómo se llama usted?"], "k": "¿Cómo se llama usted?", "t": "s"}, {"n": 9, "p": "Cómo se dice en español: What is your name? (informal, to a classmate)", "a": ["¿Cómo te llamas?"], "k": "¿Cómo te llamas?", "t": "s"}, {"n": 10, "p": "Cómo se dice en español: How are you? (formal)", "a": ["¿Cómo está usted?"], "k": "¿Cómo está usted?", "t": "s"}, {"n": 11, "p": "Cómo se dice en español: How are you? (informal)", "a": ["¿Cómo estás?"], "k": "¿Cómo estás?", "t": "s"}, {"n": 12, "p": "Cómo se dice en español: My name is Ana. (llamar)", "a": ["Me llamo Ana"], "k": "Me llamo Ana", "t": "s"}, {"n": 13, "p": "Cómo se dice en español: My name is Ana. (Mi nombre)", "a": ["Mi nombre es Ana"], "k": "Mi nombre es Ana", "t": "s"}, {"n": 14, "p": "Cómo se dice en español: I am fine, thanks.", "a": ["Estoy bien, gracias"], "k": "Estoy bien, gracias", "t": "s"}, {"n": 15, "p": "Cómo se dice en español: And you? (informal)", "a": ["¿Y tú?"], "k": "¿Y tú?", "t": "s"}, {"n": 16, "p": "Cómo se dice en español: And you? (formal)", "a": ["¿Y usted?"], "k": "¿Y usted?", "t": "s"}]}, {"title": "Parte 2: Vocabulary — Days, Months, and Time Words", "ins": "Write nouns with el, la, los, or las. Include accent marks and the ñ.", "passage": null, "qs": [{"n": 17, "p": "Cómo se dice en español: Friday", "a": ["el viernes"], "k": "el viernes", "t": "s"}, {"n": 18, "p": "Cómo se dice en español: March", "a": ["marzo", "el marzo"], "k": "marzo", "t": "s"}, {"n": 19, "p": "Cómo se dice en español: Sunday", "a": ["el domingo"], "k": "el domingo", "t": "s"}, {"n": 20, "p": "Cómo se dice en español: Saturday", "a": ["el sábado"], "k": "el sábado", "t": "s"}, {"n": 21, "p": "Cómo se dice en español: August", "a": ["agosto", "el agosto"], "k": "agosto", "t": "s"}, {"n": 22, "p": "Cómo se dice en español: November", "a": ["noviembre", "el noviembre"], "k": "noviembre", "t": "s"}, {"n": 23, "p": "Cómo se dice en español: December", "a": ["diciembre", "el diciembre"], "k": "diciembre", "t": "s"}, {"n": 24, "p": "Cómo se dice en español: Tuesday", "a": ["el martes"], "k": "el martes", "t": "s"}, {"n": 25, "p": "Cómo se dice en español: Wednesday", "a": ["el miércoles"], "k": "el miércoles", "t": "s"}, {"n": 26, "p": "Cómo se dice en español: September", "a": ["septiembre", "el septiembre"], "k": "septiembre", "t": "s"}, {"n": 27, "p": "Cómo se dice en español: April", "a": ["abril", "el abril"], "k": "abril", "t": "s"}, {"n": 28, "p": "Cómo se dice en español: Thursday", "a": ["el jueves"], "k": "el jueves", "t": "s"}, {"n": 29, "p": "Cómo se dice en español: June", "a": ["junio", "el junio"], "k": "junio", "t": "s"}, {"n": 30, "p": "Cómo se dice en español: January", "a": ["enero", "el enero"], "k": "enero", "t": "s"}, {"n": 31, "p": "Cómo se dice en español: July", "a": ["julio", "el julio"], "k": "julio", "t": "s"}, {"n": 32, "p": "Cómo se dice en español: Monday", "a": ["el lunes"], "k": "el lunes", "t": "s"}, {"n": 33, "p": "Cómo se dice en español: October", "a": ["octubre", "el octubre"], "k": "octubre", "t": "s"}, {"n": 34, "p": "Cómo se dice en español: May", "a": ["mayo", "el mayo"], "k": "mayo", "t": "s"}, {"n": 35, "p": "Cómo se dice en español: February", "a": ["febrero", "el febrero"], "k": "febrero", "t": "s"}, {"n": 36, "p": "Cómo se dice en español: month", "a": ["el mes"], "k": "el mes", "t": "s"}, {"n": 37, "p": "Cómo se dice en español: tomorrow", "a": ["mañana"], "k": "mañana", "t": "s"}, {"n": 38, "p": "Cómo se dice en español: year", "a": ["el año"], "k": "el año", "t": "s"}]}, {"title": "Parte 3: Vocabulary — School and Classroom", "ins": "Write nouns with el, la, los, or las. Include accent marks and the ñ.", "passage": null, "qs": [{"n": 39, "p": "Cómo se dice en español: pen", "a": ["el bolígrafo"], "k": "el bolígrafo", "t": "s"}, {"n": 40, "p": "Write in English: el reloj", "a": ["clock"], "k": "clock", "t": "e"}, {"n": 41, "p": "Cómo se dice en español: homework", "a": ["la tarea"], "k": "la tarea", "t": "s"}, {"n": 42, "p": "Write in English: el examen", "a": ["test"], "k": "test", "t": "e"}, {"n": 43, "p": "Cómo se dice en español: class", "a": ["la clase"], "k": "la clase", "t": "s"}, {"n": 44, "p": "Cómo se dice en español: word", "a": ["la palabra"], "k": "la palabra", "t": "s"}, {"n": 45, "p": "Cómo se dice en español: page", "a": ["la página"], "k": "la página", "t": "s"}, {"n": 46, "p": "Write in English: la pregunta", "a": ["question"], "k": "question", "t": "e"}, {"n": 47, "p": "Write in English: la computadora", "a": ["computer"], "k": "computer", "t": "e"}, {"n": 48, "p": "Cómo se dice en español: map", "a": ["el mapa"], "k": "el mapa", "t": "s"}, {"n": 49, "p": "Write in English: la calculadora", "a": ["calculator"], "k": "calculator", "t": "e"}, {"n": 50, "p": "Cómo se dice en español: dictionary", "a": ["el diccionario"], "k": "el diccionario", "t": "s"}, {"n": 51, "p": "Write in English: el proyecto", "a": ["project"], "k": "project", "t": "e"}, {"n": 52, "p": "Cómo se dice en español: student", "a": ["el estudiante", "la estudiante"], "k": "el estudiante", "t": "s"}, {"n": 53, "p": "Two words that sound alike and mean the same thing in two different languages are called ______. (answer in English)", "a": ["cognates", "cognate"], "k": "cognates", "t": "e"}, {"n": 54, "p": "Two words that sound alike and mean the same thing in two different languages are called ______. (answer in Spanish)", "a": ["cognados", "cognado"], "k": "cognados", "t": "s"}, {"n": 55, "p": "The basic form of a verb that ends in -ar, -er, or -ir (such as hablar, comer, or vivir) is called the ______. (answer in English)", "a": ["infinitive"], "k": "infinitive", "t": "e"}, {"n": 56, "p": "The basic form of a verb that ends in -ar, -er, or -ir (such as hablar, comer, or vivir) is called the ______. (answer in Spanish)", "a": ["infinitivo"], "k": "infinitivo", "t": "s"}]}, {"title": "Parte 4: Vocabulary — People and Family", "ins": "Write nouns with el, la, los, or las. Include accent marks and the ñ.", "passage": null, "qs": [{"n": 57, "p": "Cómo se dice en español: sister", "a": ["la hermana"], "k": "la hermana", "t": "s"}, {"n": 58, "p": "Cómo se dice en español: son (hijo)", "a": ["el hijo"], "k": "el hijo", "t": "s"}, {"n": 59, "p": "Cómo se dice en español: daughter (hija)", "a": ["la hija"], "k": "la hija", "t": "s"}, {"n": 60, "p": "Write in English: el chico", "a": ["boy"], "k": "boy", "t": "e"}, {"n": 61, "p": "Cómo se dice en español: girl (niña)", "a": ["la niña"], "k": "la niña", "t": "s"}]}, {"title": "Parte 5: Vocabulary — Feelings and Colors", "ins": "Include both forms when the answer has (a). Include accent marks.", "passage": null, "qs": [{"n": 62, "p": "Cómo se dice en español: tired", "a": ["cansado", "cansada", "cansado(a)"], "k": "cansado", "t": "s"}, {"n": 63, "p": "Cómo se dice en español: calm", "a": ["tranquilo", "tranquila", "tranquilo(a)"], "k": "tranquilo", "t": "s"}, {"n": 64, "p": "Cómo se dice en español: excited", "a": ["emocionado", "emocionada", "emocionado(a)"], "k": "emocionado", "t": "s"}, {"n": 65, "p": "Write in English: enfermo(a)", "a": ["sick"], "k": "sick", "t": "e"}, {"n": 66, "p": "Cómo se dice en español: well", "a": ["bien"], "k": "bien", "t": "s"}, {"n": 67, "p": "Cómo se dice en español: bad", "a": ["mal"], "k": "mal", "t": "s"}, {"n": 68, "p": "Cómo se dice en español: red", "a": ["rojo", "roja", "rojo(a)", "rojo/roja"], "k": "rojo", "t": "s"}, {"n": 69, "p": "Cómo se dice en español: blue", "a": ["azul"], "k": "azul", "t": "s"}, {"n": 70, "p": "Cómo se dice en español: green", "a": ["verde"], "k": "verde", "t": "s"}, {"n": 71, "p": "Cómo se dice en español: yellow", "a": ["amarillo", "amarilla", "amarillo(a)", "amarillo/amarilla"], "k": "amarillo", "t": "s"}, {"n": 72, "p": "Cómo se dice en español: black", "a": ["negro", "negra", "negro(a)", "negro/negra"], "k": "negro", "t": "s"}, {"n": 73, "p": "Cómo se dice en español: white", "a": ["blanco", "blanca", "blanco(a)", "blanco/blanca"], "k": "blanco", "t": "s"}, {"n": 74, "p": "Cómo se dice en español: gray", "a": ["gris"], "k": "gris", "t": "s"}, {"n": 75, "p": "Cómo se dice en español: orange", "a": ["anaranjado", "anaranjada", "anaranjado(a)", "anaranjado/anaranjada", "naranja"], "k": "anaranjado", "t": "s"}, {"n": 76, "p": "Cómo se dice en español: purple", "a": ["morado", "morada", "morado(a)", "morado/morada", "púrpura"], "k": "morado", "t": "s"}, {"n": 77, "p": "Cómo se dice en español: pink", "a": ["rosa"], "k": "rosa", "t": "s"}, {"n": 78, "p": "Cómo se dice en español: brown", "a": ["café", "marrón"], "k": "café", "t": "s"}]}, {"title": "Parte 6: Vocabulary — Places", "ins": "Write nouns with el, la, los, or las. Include accent marks and the ñ.", "passage": null, "qs": [{"n": 79, "p": "Write in English: el museo", "a": ["museum"], "k": "museum", "t": "e"}, {"n": 80, "p": "Cómo se dice en español: house", "a": ["la casa"], "k": "la casa", "t": "s"}, {"n": 81, "p": "Cómo se dice en español: library", "a": ["la biblioteca"], "k": "la biblioteca", "t": "s"}, {"n": 82, "p": "Cómo se dice en español: bookstore", "a": ["la librería"], "k": "la librería", "t": "s"}, {"n": 83, "p": "Cómo se dice en español: school", "a": ["la escuela"], "k": "la escuela", "t": "s"}, {"n": 84, "p": "Cómo se dice en español: beach", "a": ["la playa"], "k": "la playa", "t": "s"}]}, {"title": "Parte 7: Vocabulary — Verbs", "ins": "Write each verb in Spanish (the infinitive).", "passage": null, "qs": [{"n": 85, "p": "Cómo se dice en español: to dance", "a": ["bailar"], "k": "bailar", "t": "s"}, {"n": 86, "p": "Cómo se dice en español: to listen", "a": ["escuchar"], "k": "escuchar", "t": "s"}, {"n": 87, "p": "Cómo se dice en español: to walk", "a": ["caminar"], "k": "caminar", "t": "s"}, {"n": 88, "p": "Cómo se dice en español: to run", "a": ["correr"], "k": "correr", "t": "s"}, {"n": 89, "p": "Cómo se dice en español: to eat", "a": ["comer"], "k": "comer", "t": "s"}, {"n": 90, "p": "Cómo se dice en español: to write", "a": ["escribir"], "k": "escribir", "t": "s"}, {"n": 91, "p": "Cómo se dice en español: to understand", "a": ["comprender"], "k": "comprender", "t": "s"}, {"n": 92, "p": "Cómo se dice en español: to need", "a": ["necesitar"], "k": "necesitar", "t": "s"}, {"n": 93, "p": "Cómo se dice en español: to clean", "a": ["limpiar"], "k": "limpiar", "t": "s"}, {"n": 94, "p": "Cómo se dice en español: to watch (mirar)", "a": ["mirar"], "k": "mirar", "t": "s"}, {"n": 95, "p": "Cómo se dice en español: to rest", "a": ["descansar"], "k": "descansar", "t": "s"}, {"n": 96, "p": "Cómo se dice en español: to answer", "a": ["contestar", "responder"], "k": "contestar", "t": "s"}, {"n": 97, "p": "Cómo se dice en español: to visit", "a": ["visitar"], "k": "visitar", "t": "s"}, {"n": 98, "p": "Cómo se dice en español: to speak", "a": ["hablar"], "k": "hablar", "t": "s"}, {"n": 99, "p": "Cómo se dice en español: to sing", "a": ["cantar"], "k": "cantar", "t": "s"}, {"n": 100, "p": "Cómo se dice en español: to study", "a": ["estudiar"], "k": "estudiar", "t": "s"}, {"n": 101, "p": "Cómo se dice en español: to buy", "a": ["comprar"], "k": "comprar", "t": "s"}, {"n": 102, "p": "Cómo se dice en español: to help", "a": ["ayudar"], "k": "ayudar", "t": "s"}, {"n": 103, "p": "Cómo se dice en español: to cook", "a": ["cocinar"], "k": "cocinar", "t": "s"}, {"n": 104, "p": "Cómo se dice en español: to call", "a": ["llamar"], "k": "llamar", "t": "s"}, {"n": 105, "p": "Cómo se dice en español: to prepare", "a": ["preparar"], "k": "preparar", "t": "s"}, {"n": 106, "p": "Cómo se dice en español: to work", "a": ["trabajar"], "k": "trabajar", "t": "s"}, {"n": 107, "p": "Cómo se dice en español: to travel", "a": ["viajar"], "k": "viajar", "t": "s"}, {"n": 108, "p": "Cómo se dice en español: to read", "a": ["leer"], "k": "leer", "t": "s"}, {"n": 109, "p": "Cómo se dice en español: to live", "a": ["vivir"], "k": "vivir", "t": "s"}, {"n": 110, "p": "Cómo se dice en español: to learn", "a": ["aprender"], "k": "aprender", "t": "s"}, {"n": 111, "p": "Cómo se dice en español: to drink", "a": ["beber"], "k": "beber", "t": "s"}, {"n": 112, "p": "Cómo se dice en español: to swim", "a": ["nadar"], "k": "nadar", "t": "s"}]}, {"title": "Parte 8: Numbers", "ins": "Write each number as digits.", "passage": null, "qs": [{"n": 113, "p": "Write the number as digits: diecisiete", "a": ["17"], "k": "17", "t": "s"}, {"n": 114, "p": "Write the number as digits: veintiocho", "a": ["28"], "k": "28", "t": "s"}, {"n": 115, "p": "Write the number as digits: cuarenta y tres", "a": ["43"], "k": "43", "t": "s"}, {"n": 116, "p": "Write the number as digits: cincuenta y seis", "a": ["56"], "k": "56", "t": "s"}, {"n": 117, "p": "Write the number as digits: setenta y dos", "a": ["72"], "k": "72", "t": "s"}, {"n": 118, "p": "Write the number as digits: ochenta y cinco", "a": ["85"], "k": "85", "t": "s"}, {"n": 119, "p": "Write the number as digits: noventa y uno", "a": ["91"], "k": "91", "t": "s"}, {"n": 120, "p": "Write the number as digits: cien", "a": ["100"], "k": "100", "t": "s"}, {"n": 121, "p": "Write the number as digits: doscientos quince", "a": ["215"], "k": "215", "t": "s"}, {"n": 122, "p": "Write the number as digits: trescientos cuarenta", "a": ["340"], "k": "340", "t": "s"}, {"n": 123, "p": "Write the number as digits: quinientos ochenta y seis", "a": ["586"], "k": "586", "t": "s"}, {"n": 124, "p": "Write the number as digits: seiscientos setenta y ocho", "a": ["678"], "k": "678", "t": "s"}, {"n": 125, "p": "Write the number as digits: novecientos cuatro", "a": ["904"], "k": "904", "t": "s"}, {"n": 126, "p": "Write the number as digits: ciento veintinueve", "a": ["129"], "k": "129", "t": "s"}, {"n": 127, "p": "Write the number as digits: veintiséis", "a": ["26"], "k": "26", "t": "s"}, {"n": 128, "p": "Write the number as digits: setenta y nueve", "a": ["79"], "k": "79", "t": "s"}, {"n": 129, "p": "Write the number as digits: ciento treinta y ocho", "a": ["138"], "k": "138", "t": "s"}, {"n": 130, "p": "Write the number as digits: setecientos sesenta y cinco", "a": ["765"], "k": "765", "t": "s"}]}, {"title": "Parte 9: Telling Time", "ins": "Write each time in digits, for example: Son las cinco y media = 5:30.", "passage": null, "qs": [{"n": 131, "p": "Write the time in digits: Son las tres y cuarto.", "a": ["3:15"], "k": "3:15", "t": "s"}, {"n": 132, "p": "Write the time in digits: Son las cuatro y media.", "a": ["4:30"], "k": "4:30", "t": "s"}, {"n": 133, "p": "Write the time in digits: Son las siete menos cuarto.", "a": ["6:45"], "k": "6:45", "t": "s"}, {"n": 134, "p": "Write the time in digits: Es la una y veinte.", "a": ["1:20"], "k": "1:20", "t": "s"}, {"n": 135, "p": "Write the time in digits: Es la una de la noche.", "a": ["1:00 a.m.", "1:00 am", "1 am", "1:00"], "k": "1:00 a.m.", "t": "s"}, {"n": 136, "p": "Write the time in digits: Es la una de la tarde.", "a": ["1:00 p.m.", "1:00 pm", "1 pm", "1:00"], "k": "1:00 p.m.", "t": "s"}]}, {"title": "Parte 10: Subject Pronouns", "ins": "Write the one Spanish subject pronoun that fits.", "passage": null, "qs": [{"n": 137, "p": "Write the subject pronoun that replaces: Ana y yo", "a": ["nosotros"], "k": "nosotros", "t": "s"}, {"n": 138, "p": "Write the subject pronoun that replaces: Pedro", "a": ["él"], "k": "él", "t": "s"}, {"n": 139, "p": "Write the subject pronoun that replaces: Carmen", "a": ["ella"], "k": "ella", "t": "s"}, {"n": 140, "p": "Write the subject pronoun that replaces: Luis y Marta", "a": ["ellos"], "k": "ellos", "t": "s"}, {"n": 141, "p": "Write the subject pronoun that replaces: Rosa y Carmen", "a": ["ellas"], "k": "ellas", "t": "s"}, {"n": 142, "p": "Write the subject pronoun that replaces: el profesor", "a": ["él"], "k": "él", "t": "s"}, {"n": 143, "p": "Write the subject pronoun that replaces: las estudiantes", "a": ["ellas"], "k": "ellas", "t": "s"}, {"n": 144, "p": "Write the subject pronoun that replaces: tú y yo", "a": ["nosotros"], "k": "nosotros", "t": "s"}, {"n": 145, "p": "Write the subject pronoun that replaces: mi mamá y mi papá", "a": ["ellos"], "k": "ellos", "t": "s"}, {"n": 146, "p": "Write the subject pronoun that replaces: el perro", "a": ["él"], "k": "él", "t": "s"}, {"n": 147, "p": "Write the correct pronoun: used with a friend or classmate (singular, informal).", "a": ["tú"], "k": "tú", "t": "s"}, {"n": 148, "p": "Write the correct pronoun: used to show respect to an adult (singular).", "a": ["usted"], "k": "usted", "t": "s"}, {"n": 149, "p": "Write the correct pronoun: used to talk to a group of people in Latin America (informal).", "a": ["ustedes"], "k": "ustedes", "t": "s"}, {"n": 150, "p": "Write the correct pronoun: used to talk to a group of people in Latin America (formal).", "a": ["ustedes"], "k": "ustedes", "t": "s"}, {"n": 151, "p": "Write the correct pronoun: used to talk to a group of people in Spain (informal).", "a": ["vosotros"], "k": "vosotros", "t": "s"}, {"n": 152, "p": "Write the correct pronoun: used to talk to a group of people in Spain (formal).", "a": ["ustedes"], "k": "ustedes", "t": "s"}, {"n": 153, "p": "Write the subject pronoun that replaces: Pedro y tú (Latin America)", "a": ["ustedes"], "k": "ustedes", "t": "s"}]}, {"title": "Parte 11: Ser and Estar", "ins": "Write the conjugated form.", "passage": null, "qs": [{"n": 154, "p": "Conjugate in the present tense: Yo / ser", "a": ["Yo soy", "soy"], "k": "soy", "t": "s"}, {"n": 155, "p": "Conjugate in the present tense: Tú / ser", "a": ["Tú eres", "eres"], "k": "eres", "t": "s"}, {"n": 156, "p": "Conjugate in the present tense: Él / ser", "a": ["Él es", "es"], "k": "es", "t": "s"}, {"n": 157, "p": "Conjugate in the present tense: Nosotros / ser", "a": ["Nosotros somos", "somos"], "k": "somos", "t": "s"}, {"n": 158, "p": "Conjugate in the present tense: Ellas / ser", "a": ["Ellas son", "son"], "k": "son", "t": "s"}, {"n": 159, "p": "Conjugate in the present tense: Pedro y Luis / ser", "a": ["Pedro y Luis son", "son"], "k": "son", "t": "s"}, {"n": 160, "p": "Conjugate in the present tense: Yo / estar", "a": ["Yo estoy", "estoy"], "k": "estoy", "t": "s"}, {"n": 161, "p": "Conjugate in the present tense: Tú / estar", "a": ["Tú estás", "estás"], "k": "estás", "t": "s"}, {"n": 162, "p": "Conjugate in the present tense: Él / estar", "a": ["Él está", "está"], "k": "está", "t": "s"}, {"n": 163, "p": "Conjugate in the present tense: Usted / estar", "a": ["Usted está", "está"], "k": "está", "t": "s"}, {"n": 164, "p": "Conjugate in the present tense: Ellos / estar", "a": ["Ellos están", "están"], "k": "están", "t": "s"}, {"n": 165, "p": "Conjugate in the present tense: Ustedes / estar", "a": ["Ustedes están", "están"], "k": "están", "t": "s"}]}, {"title": "Parte 12: Regular -ar, -er, and -ir Verbs", "ins": "Conjugate each verb for the subject in the present tense.", "passage": null, "qs": [{"n": 166, "p": "Conjugate in the present tense: Yo / vivir", "a": ["Yo vivo", "vivo"], "k": "vivo", "t": "s"}, {"n": 167, "p": "Conjugate in the present tense: Yo / aprender", "a": ["Yo aprendo", "aprendo"], "k": "aprendo", "t": "s"}, {"n": 168, "p": "Conjugate in the present tense: Tú y yo / comer", "a": ["Tú y yo comemos", "comemos"], "k": "comemos", "t": "s"}, {"n": 169, "p": "Conjugate in the present tense: Marta y yo / bailar", "a": ["Marta y yo bailamos", "bailamos"], "k": "bailamos", "t": "s"}, {"n": 170, "p": "Conjugate in the present tense: Ellos / cocinar", "a": ["Ellos cocinan", "cocinan"], "k": "cocinan", "t": "s"}, {"n": 171, "p": "Conjugate in the present tense: Ella / enseñar", "a": ["Ella enseña", "enseña"], "k": "enseña", "t": "s"}, {"n": 172, "p": "Conjugate in the present tense: Yo / escribir", "a": ["Yo escribo", "escribo"], "k": "escribo", "t": "s"}, {"n": 173, "p": "Conjugate in the present tense: Tú / ayudar", "a": ["Tú ayudas", "ayudas"], "k": "ayudas", "t": "s"}, {"n": 174, "p": "Conjugate in the present tense: Usted / correr", "a": ["Usted corre", "corre"], "k": "corre", "t": "s"}, {"n": 175, "p": "Conjugate in the present tense: Yo / cantar", "a": ["Yo canto", "canto"], "k": "canto", "t": "s"}, {"n": 176, "p": "Conjugate in the present tense: Nosotros / usar", "a": ["Nosotros usamos", "usamos"], "k": "usamos", "t": "s"}, {"n": 177, "p": "Conjugate in the present tense: Yo / descansar", "a": ["Yo descanso", "descanso"], "k": "descanso", "t": "s"}, {"n": 178, "p": "Conjugate in the present tense: Usted / limpiar", "a": ["Usted limpia", "limpia"], "k": "limpia", "t": "s"}, {"n": 179, "p": "Conjugate in the present tense: Tú / bailar", "a": ["Tú bailas", "bailas"], "k": "bailas", "t": "s"}, {"n": 180, "p": "Conjugate in the present tense: Ella / escuchar", "a": ["Ella escucha", "escucha"], "k": "escucha", "t": "s"}, {"n": 181, "p": "Conjugate in the present tense: Ellas / mirar", "a": ["Ellas miran", "miran"], "k": "miran", "t": "s"}, {"n": 182, "p": "Conjugate in the present tense: Ella / vivir", "a": ["Ella vive", "vive"], "k": "vive", "t": "s"}, {"n": 183, "p": "Conjugate in the present tense: Nosotros / caminar", "a": ["Nosotros caminamos", "caminamos"], "k": "caminamos", "t": "s"}, {"n": 184, "p": "Conjugate in the present tense: Ustedes / beber", "a": ["Ustedes beben", "beben"], "k": "beben", "t": "s"}, {"n": 185, "p": "Conjugate in the present tense: Tú / beber", "a": ["Tú bebes", "bebes"], "k": "bebes", "t": "s"}, {"n": 186, "p": "Conjugate in the present tense: Los estudiantes / vivir", "a": ["Los estudiantes viven", "viven"], "k": "viven", "t": "s"}, {"n": 187, "p": "Conjugate in the present tense: Ustedes / nadar", "a": ["Ustedes nadan", "nadan"], "k": "nadan", "t": "s"}, {"n": 188, "p": "Conjugate in the present tense: Él / dibujar", "a": ["Él dibuja", "dibuja"], "k": "dibuja", "t": "s"}, {"n": 189, "p": "Conjugate in the present tense: Ella / comprender", "a": ["Ella comprende", "comprende"], "k": "comprende", "t": "s"}, {"n": 190, "p": "Conjugate in the present tense: Nosotros / correr", "a": ["Nosotros corremos", "corremos"], "k": "corremos", "t": "s"}, {"n": 191, "p": "Conjugate in the present tense: Nosotros / compartir", "a": ["Nosotros compartimos", "compartimos"], "k": "compartimos", "t": "s"}, {"n": 192, "p": "Conjugate in the present tense: Yo / comer", "a": ["Yo como", "como"], "k": "como", "t": "s"}, {"n": 193, "p": "Conjugate in the present tense: Tú / abrir", "a": ["Tú abres", "abres"], "k": "abres", "t": "s"}, {"n": 194, "p": "Conjugate in the present tense: Ella / compartir", "a": ["Ella comparte", "comparte"], "k": "comparte", "t": "s"}, {"n": 195, "p": "Conjugate in the present tense: Ellos / vender", "a": ["Ellos venden", "venden"], "k": "venden", "t": "s"}, {"n": 196, "p": "Conjugate in the present tense: Ellos / escribir", "a": ["Ellos escriben", "escriben"], "k": "escriben", "t": "s"}, {"n": 197, "p": "Conjugate in the present tense: Ustedes / abrir", "a": ["Ustedes abren", "abren"], "k": "abren", "t": "s"}]}, {"title": "Parte 13: Ir and Tener", "ins": "Conjugate each verb for the subject in the present tense.", "passage": null, "qs": [{"n": 198, "p": "Conjugate in the present tense: Él / ir", "a": ["Él va", "va"], "k": "va", "t": "s"}, {"n": 199, "p": "Conjugate in the present tense: Ella / ir", "a": ["Ella va", "va"], "k": "va", "t": "s"}, {"n": 200, "p": "Conjugate in the present tense: Ellos / ir", "a": ["Ellos van", "van"], "k": "van", "t": "s"}, {"n": 201, "p": "Conjugate in the present tense: Ellas / ir", "a": ["Ellas van", "van"], "k": "van", "t": "s"}, {"n": 202, "p": "Conjugate in the present tense: Usted / ir", "a": ["Usted va", "va"], "k": "va", "t": "s"}, {"n": 203, "p": "Conjugate in the present tense: Vosotros / ir", "a": ["Vosotros vais", "vais"], "k": "vais", "t": "s"}, {"n": 204, "p": "Conjugate in the present tense: Ella / tener", "a": ["Ella tiene", "tiene"], "k": "tiene", "t": "s"}, {"n": 205, "p": "Conjugate in the present tense: Usted / tener", "a": ["Usted tiene", "tiene"], "k": "tiene", "t": "s"}, {"n": 206, "p": "Conjugate in the present tense: Ustedes / tener", "a": ["Ustedes tienen", "tienen"], "k": "tienen", "t": "s"}, {"n": 207, "p": "Conjugate in the present tense: Ellas / tener", "a": ["Ellas tienen", "tienen"], "k": "tienen", "t": "s"}, {"n": 208, "p": "Conjugate in the present tense: Vosotros / tener", "a": ["Vosotros tenéis", "tenéis"], "k": "tenéis", "t": "s"}, {"n": 209, "p": "Conjugate in the present tense: Ana y yo / tener", "a": ["Ana y yo tenemos", "tenemos"], "k": "tenemos", "t": "s"}, {"n": 210, "p": "Conjugate in the present tense: Pedro y Luis / tener", "a": ["Pedro y Luis tienen", "tienen"], "k": "tienen", "t": "s"}]}, {"title": "Parte 14: Tener Expressions", "ins": "Write the expression or sentence in Spanish.", "passage": null, "qs": [{"n": 211, "p": "Cómo se dice en español: to be thirsty", "a": ["tener sed"], "k": "tener sed", "t": "s"}, {"n": 212, "p": "Cómo se dice en español: to be hot", "a": ["tener calor"], "k": "tener calor", "t": "s"}, {"n": 213, "p": "Cómo se dice en español: to be right", "a": ["tener razón"], "k": "tener razón", "t": "s"}, {"n": 214, "p": "Cómo se dice en español: to be afraid", "a": ["tener miedo"], "k": "tener miedo", "t": "s"}, {"n": 215, "p": "Cómo se dice en español: to be in a hurry", "a": ["tener prisa"], "k": "tener prisa", "t": "s"}, {"n": 216, "p": "Cómo se dice en español: to have to (do something)", "a": ["tener que"], "k": "tener que", "t": "s"}, {"n": 217, "p": "Translate to Spanish: She is thirsty.", "a": ["Ella tiene sed", "tiene sed"], "k": "Ella tiene sed", "t": "s"}, {"n": 218, "p": "Translate to Spanish: We are hot.", "a": ["Nosotros tenemos calor", "tenemos calor"], "k": "Nosotros tenemos calor", "t": "s"}, {"n": 219, "p": "Translate to Spanish: I am afraid.", "a": ["Yo tengo miedo", "tengo miedo"], "k": "Yo tengo miedo", "t": "s"}, {"n": 220, "p": "Translate to Spanish: They are in a hurry.", "a": ["Ellos tienen prisa", "tienen prisa"], "k": "Ellos tienen prisa", "t": "s"}, {"n": 221, "p": "Translate to Spanish: Marta is 15 years old.", "a": ["Marta tiene quince años"], "k": "Marta tiene quince años", "t": "s"}, {"n": 222, "p": "Translate to Spanish: We have to study.", "a": ["Nosotros tenemos que estudiar", "tenemos que estudiar"], "k": "Nosotros tenemos que estudiar", "t": "s"}]}, {"title": "Parte 15: Question Words", "ins": "Include accent marks and ¿ ?. REMEMBER ACCENT MARKS!", "passage": null, "qs": [{"n": 223, "p": "Cómo se dice en español: What?", "a": ["¿Qué?"], "k": "¿Qué?", "t": "s"}, {"n": 224, "p": "Cómo se dice en español: When?", "a": ["¿Cuándo?"], "k": "¿Cuándo?", "t": "s"}, {"n": 225, "p": "Cómo se dice en español: Where?", "a": ["¿Dónde?"], "k": "¿Dónde?", "t": "s"}, {"n": 226, "p": "Cómo se dice en español: How?", "a": ["¿Cómo?"], "k": "¿Cómo?", "t": "s"}, {"n": 227, "p": "Cómo se dice en español: How much?", "a": ["¿Cuánto?", "¿Cuánto(a)?", "¿Cuánta?"], "k": "¿Cuánto?", "t": "s"}, {"n": 228, "p": "Cómo se dice en español: Which?", "a": ["¿Cuál?"], "k": "¿Cuál?", "t": "s"}, {"n": 229, "p": "Fill in the blank with a question word: ¿___ años tienes?", "a": ["cuántos"], "k": "cuántos", "t": "s"}, {"n": 230, "p": "Fill in the blank with a question word: ¿___ se llama la profesora?", "a": ["cómo"], "k": "cómo", "t": "s"}]}, {"title": "Parte 16: Gustar in Sentences", "ins": "Translate or complete each sentence. Include accent marks and punctuation.", "passage": null, "qs": [{"n": 231, "p": "Translate to Spanish: I like to dance.", "a": ["Me gusta bailar"], "k": "Me gusta bailar", "t": "s"}, {"n": 232, "p": "Translate to Spanish: I like the books.", "a": ["Me gustan los libros"], "k": "Me gustan los libros", "t": "s"}, {"n": 233, "p": "Translate to Spanish: I like the country.", "a": ["Me gusta el país"], "k": "Me gusta el país", "t": "s"}, {"n": 234, "p": "Translate to Spanish: I like cats.", "a": ["Me gustan los gatos"], "k": "Me gustan los gatos", "t": "s"}, {"n": 235, "p": "Translate to Spanish: I like to travel.", "a": ["Me gusta viajar"], "k": "Me gusta viajar", "t": "s"}, {"n": 236, "p": "Translate to Spanish: I like the river.", "a": ["Me gusta el río"], "k": "Me gusta el río", "t": "s"}, {"n": 237, "p": "Fill in the blank (gusta or gustan): Me ___ las tiendas.", "a": ["gustan"], "k": "gustan", "t": "s"}, {"n": 238, "p": "Fill in the blank (gusta or gustan): Me ___ correr.", "a": ["gusta"], "k": "gusta", "t": "s"}, {"n": 239, "p": "Fill in the blank (gusta or gustan): Me ___ el parque.", "a": ["gusta"], "k": "gusta", "t": "s"}]}, {"title": "Parte 17: Pronunciation (R Sounds)", "ins": "Write one word: flap, trill, or retroflex.", "passage": null, "qs": [{"n": 240, "p": "Name the r sound in the Spanish word “pero” (flap, trill, or retroflex).", "a": ["flap", "tap"], "k": "flap", "t": "s"}, {"n": 241, "p": "Name the r sound in the Spanish word “carro” (flap, trill, or retroflex).", "a": ["trill"], "k": "trill", "t": "s"}, {"n": 242, "p": "Name the r sound in the English word “red” (flap, trill, or retroflex).", "a": ["retroflex"], "k": "retroflex", "t": "s"}, {"n": 243, "p": "Name the r sound in the Spanish word “rosa” (flap, trill, or retroflex).", "a": ["trill"], "k": "trill", "t": "s"}, {"n": 244, "p": "Name the r sound in the Spanish word “cara” (flap, trill, or retroflex).", "a": ["flap", "tap"], "k": "flap", "t": "s"}, {"n": 245, "p": "Name the r sound in the Spanish word “río” (flap, trill, or retroflex).", "a": ["trill"], "k": "trill", "t": "s"}]}, {"title": "Parte 18: Simple IPA", "ins": "Choose the letter of the correct IPA symbol. There is one question for each symbol.", "passage": null, "qs": [{"n": 246, "p": "Choose the correct IPA symbol for the word “ella” in Spanish.", "a": ["a", "Glide [ j ]", "glide", "j"], "k": "a. Glide [ j ]", "t": "s", "o": ["Glide [ j ]", "Lateral liquid [ l ]", "Trill [ r ]", "Voiceless alveopalatal fricative [ ʃ ]", "Voiced alveopalatal affricate [ dʒ ]"]}, {"n": 247, "p": "Choose the correct IPA symbol for the first sound of the Spanish word “luna”.", "a": ["b", "Lateral liquid [ l ]", "lateral liquid", "lateral", "l"], "k": "b. Lateral liquid [ l ]", "t": "s", "o": ["Glide [ j ]", "Lateral liquid [ l ]", "Trill [ r ]", "Voiceless alveopalatal fricative [ ʃ ]", "Voiced alveopalatal affricate [ dʒ ]"]}, {"n": 248, "p": "Choose the correct IPA symbol for the “rr” in the Spanish word “carro”.", "a": ["c", "Trill [ r ]", "trill", "r"], "k": "c. Trill [ r ]", "t": "s", "o": ["Glide [ j ]", "Lateral liquid [ l ]", "Trill [ r ]", "Voiceless alveopalatal fricative [ ʃ ]", "Voiced alveopalatal affricate [ dʒ ]"]}, {"n": 249, "p": "Choose the correct IPA symbol for the “ll” in the Spanish word “amarillo” as pronounced in Argentina and Uruguay.", "a": ["d", "Voiceless alveopalatal fricative [ ʃ ]", "voiceless alveopalatal fricative", "fricative", "ʃ"], "k": "d. Voiceless alveopalatal fricative [ ʃ ]", "t": "s", "o": ["Glide [ j ]", "Lateral liquid [ l ]", "Trill [ r ]", "Voiceless alveopalatal fricative [ ʃ ]", "Voiced alveopalatal affricate [ dʒ ]"]}, {"n": 250, "p": "Some speakers say “yo” almost like the “j” and the “dge” in English “judge”. Which symbol represents that in IPA?", "a": ["e", "Voiced alveopalatal affricate [ dʒ ]", "voiced alveopalatal affricate", "affricate", "dʒ"], "k": "e. Voiced alveopalatal affricate [ dʒ ]", "t": "s", "o": ["Glide [ j ]", "Lateral liquid [ l ]", "Trill [ r ]", "Voiceless alveopalatal fricative [ ʃ ]", "Voiced alveopalatal affricate [ dʒ ]"]}]}, {"title": "Parte 19: Partido de tenis", "ins": "Write one Spanish pronoun.", "passage": null, "qs": [{"n": 251, "p": "Write the pronoun response to: tú", "a": ["yo"], "k": "yo", "t": "s"}, {"n": 252, "p": "Write the pronoun response to: ella", "a": ["ella"], "k": "ella", "t": "s"}, {"n": 253, "p": "Write the pronoun response to: usted", "a": ["yo"], "k": "yo", "t": "s"}, {"n": 254, "p": "Write the pronoun response to: ustedes", "a": ["nosotros"], "k": "nosotros", "t": "s"}, {"n": 255, "p": "Write the pronoun response to: él", "a": ["él"], "k": "él", "t": "s"}, {"n": 256, "p": "Write the pronoun response to: yo", "a": ["tú"], "k": "tú", "t": "s"}, {"n": 257, "p": "Write the pronoun response to: nosotros", "a": ["ustedes", "vosotros"], "k": "ustedes", "t": "s"}, {"n": 258, "p": "Write the pronoun response to: ellos", "a": ["ellos"], "k": "ellos", "t": "s"}, {"n": 259, "p": "Write the pronoun response to: vosotros", "a": ["nosotros"], "k": "nosotros", "t": "s"}]}, {"title": "Parte 20: Reading — Un diálogo", "ins": "Read the dialogue, then answer each question with a short answer.", "passage": ["ANA: Hola, Luis. ¿Cómo estás?", "LUIS: Estoy cansado. Tengo un examen de historia hoy.", "ANA: ¡Yo también! Mi examen es a las dos de la tarde. ¿Y tu examen?", "LUIS: Es a las diez de la mañana. Después voy a la biblioteca.", "ANA: Yo voy al gimnasio con mi hermana. ¡Buena suerte!", "LUIS: Gracias. ¡Hasta luego!"], "qs": [{"n": 260, "p": "¿Cómo está Luis?", "a": ["cansado", "está cansado", "Luis está cansado"], "k": "cansado", "t": "s"}, {"n": 261, "p": "¿Qué clase es el examen?", "a": ["historia", "de historia", "el examen de historia", "es de historia", "la clase de historia"], "k": "historia", "t": "s"}, {"n": 262, "p": "¿A qué hora es el examen de Ana?", "a": ["a las dos de la tarde", "a las dos", "las dos", "dos", "a las 2", "2:00"], "k": "a las dos de la tarde", "t": "s"}, {"n": 263, "p": "¿Adónde va Luis después?", "a": ["a la biblioteca", "la biblioteca", "va a la biblioteca", "Luis va a la biblioteca"], "k": "a la biblioteca", "t": "s"}, {"n": 264, "p": "¿Con quién va Ana al gimnasio?", "a": ["con su hermana", "con la hermana de Ana", "su hermana", "con mi hermana", "con hermana", "con ella"], "k": "con su hermana", "t": "s"}, {"n": 265, "p": "Write in English what “Buena suerte” means.", "a": ["good luck"], "k": "good luck", "t": "e"}, {"n": 266, "p": "¿Quién tiene el examen primero (first)?", "a": ["Luis"], "k": "Luis", "t": "s"}, {"n": 267, "p": "Write the verb in the dialogue that means “I have”.", "a": ["tengo"], "k": "tengo", "t": "s"}]}],es:[{"title": "Parte 1: Greetings and Polite Expressions", "ins": "Write the English meaning of each expression.", "passage": null, "qs": [{"n": 1, "p": "Write in English: Buenos días", "a": ["Good morning."], "k": "Good morning.", "t": "e"}, {"n": 2, "p": "Write in English: Buenas tardes", "a": ["Good afternoon."], "k": "Good afternoon.", "t": "e"}, {"n": 3, "p": "Write in English: Buenas noches", "a": ["Good night."], "k": "Good night.", "t": "e"}, {"n": 4, "p": "Write in English: Hasta luego", "a": ["See you later."], "k": "See you later.", "t": "e"}, {"n": 5, "p": "Write in English: Por favor", "a": ["Please."], "k": "Please.", "t": "e"}, {"n": 6, "p": "Write in English: Gracias", "a": ["Thank you."], "k": "Thank you.", "t": "e"}, {"n": 7, "p": "Write in English: De nada", "a": ["You’re welcome.", "you’re welcome.", "you are welcome.", "you're welcome.", "you’re welcome"], "k": "You’re welcome.", "t": "e"}, {"n": 8, "p": "Write in English: ¿Cómo se llama usted?", "a": ["What is your name?", "What's your name?"], "k": "What is your name?", "t": "e"}, {"n": 9, "p": "Write in English: ¿Cómo te llamas?", "a": ["What is your name?", "What's your name?"], "k": "What is your name?", "t": "e"}, {"n": 10, "p": "Write in English: ¿Cómo está usted?", "a": ["How are you?"], "k": "How are you?", "t": "e"}, {"n": 11, "p": "Write in English: ¿Cómo estás?", "a": ["How are you?"], "k": "How are you?", "t": "e"}, {"n": 12, "p": "Write in English: Me llamo Ana", "a": ["My name is Ana.", "I am called Ana.", "I'm called Ana.", "I call myself Ana."], "k": "My name is Ana.", "t": "e"}, {"n": 13, "p": "Write in English: Mi nombre es Ana", "a": ["My name is Ana."], "k": "My name is Ana.", "t": "e"}, {"n": 14, "p": "Write in English: Estoy bien, gracias", "a": ["I am fine, thanks.", "I'm fine, thanks."], "k": "I am fine, thanks.", "t": "e"}, {"n": 15, "p": "Write in English: ¿Y tú?", "a": ["And you?"], "k": "And you?", "t": "e"}, {"n": 16, "p": "Write in English: ¿Y usted?", "a": ["And you?"], "k": "And you?", "t": "e"}]}, {"title": "Parte 2: Vocabulary — Days, Months, and Time Words", "ins": "Write the English meaning of each word.", "passage": null, "qs": [{"n": 17, "p": "Write in English: el viernes", "a": ["Friday"], "k": "Friday", "t": "e"}, {"n": 18, "p": "Write in English: marzo", "a": ["March"], "k": "March", "t": "e"}, {"n": 19, "p": "Write in English: el domingo", "a": ["Sunday"], "k": "Sunday", "t": "e"}, {"n": 20, "p": "Write in English: el sábado", "a": ["Saturday"], "k": "Saturday", "t": "e"}, {"n": 21, "p": "Write in English: agosto", "a": ["August"], "k": "August", "t": "e"}, {"n": 22, "p": "Write in English: noviembre", "a": ["November"], "k": "November", "t": "e"}, {"n": 23, "p": "Write in English: diciembre", "a": ["December"], "k": "December", "t": "e"}, {"n": 24, "p": "Write in English: el martes", "a": ["Tuesday"], "k": "Tuesday", "t": "e"}, {"n": 25, "p": "Write in English: el miércoles", "a": ["Wednesday"], "k": "Wednesday", "t": "e"}, {"n": 26, "p": "Write in English: septiembre", "a": ["September"], "k": "September", "t": "e"}, {"n": 27, "p": "Write in English: abril", "a": ["April"], "k": "April", "t": "e"}, {"n": 28, "p": "Write in English: el jueves", "a": ["Thursday"], "k": "Thursday", "t": "e"}, {"n": 29, "p": "Write in English: junio", "a": ["June"], "k": "June", "t": "e"}, {"n": 30, "p": "Write in English: enero", "a": ["January"], "k": "January", "t": "e"}, {"n": 31, "p": "Write in English: julio", "a": ["July"], "k": "July", "t": "e"}, {"n": 32, "p": "Write in English: el lunes", "a": ["Monday"], "k": "Monday", "t": "e"}, {"n": 33, "p": "Write in English: octubre", "a": ["October"], "k": "October", "t": "e"}, {"n": 34, "p": "Write in English: mayo", "a": ["May"], "k": "May", "t": "e"}, {"n": 35, "p": "Write in English: febrero", "a": ["February"], "k": "February", "t": "e"}, {"n": 36, "p": "Write in English: el mes", "a": ["month"], "k": "month", "t": "e"}, {"n": 37, "p": "Write in English: mañana", "a": ["tomorrow", "morning"], "k": "tomorrow", "t": "e"}, {"n": 38, "p": "Write in English: el año", "a": ["year"], "k": "year", "t": "e"}]}, {"title": "Parte 3: Vocabulary — School and Classroom", "ins": "Write the English meaning of each word. Answer the cognate questions as written.", "passage": null, "qs": [{"n": 39, "p": "Write in English: el bolígrafo", "a": ["pen", "ballpoint pen"], "k": "pen", "t": "e"}, {"n": 40, "p": "Write in English: el reloj", "a": ["clock"], "k": "clock", "t": "e"}, {"n": 41, "p": "Write in English: la tarea", "a": ["homework", "assignment"], "k": "homework", "t": "e"}, {"n": 42, "p": "Write in English: el examen", "a": ["test"], "k": "test", "t": "e"}, {"n": 43, "p": "Write in English: la clase", "a": ["class", "classroom"], "k": "class", "t": "e"}, {"n": 44, "p": "Write in English: la palabra", "a": ["word"], "k": "word", "t": "e"}, {"n": 45, "p": "Write in English: la página", "a": ["page"], "k": "page", "t": "e"}, {"n": 46, "p": "Write in English: la pregunta", "a": ["question"], "k": "question", "t": "e"}, {"n": 47, "p": "Write in English: la computadora", "a": ["computer"], "k": "computer", "t": "e"}, {"n": 48, "p": "Write in English: el mapa", "a": ["map"], "k": "map", "t": "e"}, {"n": 49, "p": "Write in English: la calculadora", "a": ["calculator"], "k": "calculator", "t": "e"}, {"n": 50, "p": "Write in English: el diccionario", "a": ["dictionary"], "k": "dictionary", "t": "e"}, {"n": 51, "p": "Write in English: el proyecto", "a": ["project"], "k": "project", "t": "e"}, {"n": 52, "p": "Write in English: el estudiante", "a": ["student"], "k": "student", "t": "e"}, {"n": 53, "p": "Two words that sound alike and mean the same thing in two different languages are called ______. (answer in English)", "a": ["cognates", "cognate"], "k": "cognates", "t": "e"}, {"n": 54, "p": "Two words that sound alike and mean the same thing in two different languages are called ______. (answer in Spanish)", "a": ["cognados", "cognado"], "k": "cognados", "t": "s"}, {"n": 55, "p": "The basic form of a verb that ends in -ar, -er, or -ir (such as hablar, comer, or vivir) is called the ______. (answer in English)", "a": ["infinitive"], "k": "infinitive", "t": "e"}, {"n": 56, "p": "The basic form of a verb that ends in -ar, -er, or -ir (such as hablar, comer, or vivir) is called the ______. (answer in Spanish)", "a": ["infinitivo"], "k": "infinitivo", "t": "s"}]}, {"title": "Parte 4: Vocabulary — People and Family", "ins": "Write the English meaning of each word.", "passage": null, "qs": [{"n": 57, "p": "Write in English: la hermana", "a": ["sister"], "k": "sister", "t": "e"}, {"n": 58, "p": "Write in English: el hijo", "a": ["son"], "k": "son", "t": "e"}, {"n": 59, "p": "Write in English: la hija", "a": ["daughter"], "k": "daughter", "t": "e"}, {"n": 60, "p": "Write in English: el chico", "a": ["boy"], "k": "boy", "t": "e"}, {"n": 61, "p": "Write in English: la niña", "a": ["girl"], "k": "girl", "t": "e"}]}, {"title": "Parte 5: Vocabulary — Feelings and Colors", "ins": "Write the English meaning of each word.", "passage": null, "qs": [{"n": 62, "p": "Write in English: cansado(a)", "a": ["tired"], "k": "tired", "t": "e"}, {"n": 63, "p": "Write in English: tranquilo(a)", "a": ["calm"], "k": "calm", "t": "e"}, {"n": 64, "p": "Write in English: emocionado(a)", "a": ["excited"], "k": "excited", "t": "e"}, {"n": 65, "p": "Write in English: enfermo(a)", "a": ["sick"], "k": "sick", "t": "e"}, {"n": 66, "p": "Write in English: bien", "a": ["well", "fine", "good"], "k": "well", "t": "e"}, {"n": 67, "p": "Write in English: mal", "a": ["bad", "badly", "ill"], "k": "bad", "t": "e"}, {"n": 68, "p": "Write in English: rojo(a)", "a": ["red"], "k": "red", "t": "e"}, {"n": 69, "p": "Write in English: azul", "a": ["blue"], "k": "blue", "t": "e"}, {"n": 70, "p": "Write in English: verde", "a": ["green"], "k": "green", "t": "e"}, {"n": 71, "p": "Write in English: amarillo(a)", "a": ["yellow"], "k": "yellow", "t": "e"}, {"n": 72, "p": "Write in English: negro(a)", "a": ["black"], "k": "black", "t": "e"}, {"n": 73, "p": "Write in English: blanco(a)", "a": ["white"], "k": "white", "t": "e"}, {"n": 74, "p": "Write in English: gris", "a": ["gray"], "k": "gray", "t": "e"}, {"n": 75, "p": "Write in English: anaranjado(a)", "a": ["orange"], "k": "orange", "t": "e"}, {"n": 76, "p": "Write in English: morado(a)", "a": ["purple"], "k": "purple", "t": "e"}, {"n": 77, "p": "Write in English: rosa", "a": ["pink"], "k": "pink", "t": "e"}, {"n": 78, "p": "Write in English: café", "a": ["brown"], "k": "brown", "t": "e"}]}, {"title": "Parte 6: Vocabulary — Places", "ins": "Write the English meaning of each word.", "passage": null, "qs": [{"n": 79, "p": "Write in English: el museo", "a": ["museum"], "k": "museum", "t": "e"}, {"n": 80, "p": "Write in English: la casa", "a": ["house", "home"], "k": "house", "t": "e"}, {"n": 81, "p": "Write in English: la biblioteca", "a": ["library"], "k": "library", "t": "e"}, {"n": 82, "p": "Write in English: la librería", "a": ["bookstore", "book store"], "k": "bookstore", "t": "e"}, {"n": 83, "p": "Write in English: la escuela", "a": ["school"], "k": "school", "t": "e"}, {"n": 84, "p": "Write in English: la playa", "a": ["beach"], "k": "beach", "t": "e"}]}, {"title": "Parte 7: Vocabulary — Verbs", "ins": "Write the English meaning of each verb.", "passage": null, "qs": [{"n": 85, "p": "Write in English: bailar", "a": ["to dance"], "k": "to dance", "t": "e"}, {"n": 86, "p": "Write in English: escuchar", "a": ["to listen"], "k": "to listen", "t": "e"}, {"n": 87, "p": "Write in English: caminar", "a": ["to walk"], "k": "to walk", "t": "e"}, {"n": 88, "p": "Write in English: correr", "a": ["to run"], "k": "to run", "t": "e"}, {"n": 89, "p": "Write in English: comer", "a": ["to eat"], "k": "to eat", "t": "e"}, {"n": 90, "p": "Write in English: escribir", "a": ["to write"], "k": "to write", "t": "e"}, {"n": 91, "p": "Write in English: comprender", "a": ["to understand"], "k": "to understand", "t": "e"}, {"n": 92, "p": "Write in English: necesitar", "a": ["to need"], "k": "to need", "t": "e"}, {"n": 93, "p": "Write in English: limpiar", "a": ["to clean"], "k": "to clean", "t": "e"}, {"n": 94, "p": "Write in English: mirar", "a": ["to watch", "to look", "to look at", "to see"], "k": "to watch", "t": "e"}, {"n": 95, "p": "Write in English: descansar", "a": ["to rest"], "k": "to rest", "t": "e"}, {"n": 96, "p": "Write in English: contestar", "a": ["to answer", "to reply"], "k": "to answer", "t": "e"}, {"n": 97, "p": "Write in English: visitar", "a": ["to visit"], "k": "to visit", "t": "e"}, {"n": 98, "p": "Write in English: hablar", "a": ["to speak"], "k": "to speak", "t": "e"}, {"n": 99, "p": "Write in English: cantar", "a": ["to sing"], "k": "to sing", "t": "e"}, {"n": 100, "p": "Write in English: estudiar", "a": ["to study"], "k": "to study", "t": "e"}, {"n": 101, "p": "Write in English: comprar", "a": ["to buy"], "k": "to buy", "t": "e"}, {"n": 102, "p": "Write in English: ayudar", "a": ["to help"], "k": "to help", "t": "e"}, {"n": 103, "p": "Write in English: cocinar", "a": ["to cook"], "k": "to cook", "t": "e"}, {"n": 104, "p": "Write in English: llamar", "a": ["to call"], "k": "to call", "t": "e"}, {"n": 105, "p": "Write in English: preparar", "a": ["to prepare"], "k": "to prepare", "t": "e"}, {"n": 106, "p": "Write in English: trabajar", "a": ["to work"], "k": "to work", "t": "e"}, {"n": 107, "p": "Write in English: viajar", "a": ["to travel"], "k": "to travel", "t": "e"}, {"n": 108, "p": "Write in English: leer", "a": ["to read"], "k": "to read", "t": "e"}, {"n": 109, "p": "Write in English: vivir", "a": ["to live"], "k": "to live", "t": "e"}, {"n": 110, "p": "Write in English: aprender", "a": ["to learn"], "k": "to learn", "t": "e"}, {"n": 111, "p": "Write in English: beber", "a": ["to drink"], "k": "to drink", "t": "e"}, {"n": 112, "p": "Write in English: nadar", "a": ["to swim"], "k": "to swim", "t": "e"}]}, {"title": "Parte 8: Numbers", "ins": "Write each number as digits.", "passage": null, "qs": [{"n": 113, "p": "Write the number as digits: diecisiete", "a": ["17"], "k": "17", "t": "s"}, {"n": 114, "p": "Write the number as digits: veintiocho", "a": ["28"], "k": "28", "t": "s"}, {"n": 115, "p": "Write the number as digits: cuarenta y tres", "a": ["43"], "k": "43", "t": "s"}, {"n": 116, "p": "Write the number as digits: cincuenta y seis", "a": ["56"], "k": "56", "t": "s"}, {"n": 117, "p": "Write the number as digits: setenta y dos", "a": ["72"], "k": "72", "t": "s"}, {"n": 118, "p": "Write the number as digits: ochenta y cinco", "a": ["85"], "k": "85", "t": "s"}, {"n": 119, "p": "Write the number as digits: noventa y uno", "a": ["91"], "k": "91", "t": "s"}, {"n": 120, "p": "Write the number as digits: cien", "a": ["100"], "k": "100", "t": "s"}, {"n": 121, "p": "Write the number as digits: doscientos quince", "a": ["215"], "k": "215", "t": "s"}, {"n": 122, "p": "Write the number as digits: trescientos cuarenta", "a": ["340"], "k": "340", "t": "s"}, {"n": 123, "p": "Write the number as digits: quinientos ochenta y seis", "a": ["586"], "k": "586", "t": "s"}, {"n": 124, "p": "Write the number as digits: seiscientos setenta y ocho", "a": ["678"], "k": "678", "t": "s"}, {"n": 125, "p": "Write the number as digits: novecientos cuatro", "a": ["904"], "k": "904", "t": "s"}, {"n": 126, "p": "Write the number as digits: ciento veintinueve", "a": ["129"], "k": "129", "t": "s"}, {"n": 127, "p": "Write the number as digits: veintiséis", "a": ["26"], "k": "26", "t": "s"}, {"n": 128, "p": "Write the number as digits: setenta y nueve", "a": ["79"], "k": "79", "t": "s"}, {"n": 129, "p": "Write the number as digits: ciento treinta y ocho", "a": ["138"], "k": "138", "t": "s"}, {"n": 130, "p": "Write the number as digits: setecientos sesenta y cinco", "a": ["765"], "k": "765", "t": "s"}]}, {"title": "Parte 9: Telling Time", "ins": "Write each time in digits, for example: Son las cinco y media = 5:30.", "passage": null, "qs": [{"n": 131, "p": "Write the time in digits: Son las tres y cuarto.", "a": ["3:15"], "k": "3:15", "t": "s"}, {"n": 132, "p": "Write the time in digits: Son las cuatro y media.", "a": ["4:30"], "k": "4:30", "t": "s"}, {"n": 133, "p": "Write the time in digits: Son las siete menos cuarto.", "a": ["6:45"], "k": "6:45", "t": "s"}, {"n": 134, "p": "Write the time in digits: Es la una y veinte.", "a": ["1:20"], "k": "1:20", "t": "s"}, {"n": 135, "p": "Write the time in digits: Es la una de la noche.", "a": ["1:00 a.m.", "1:00 am", "1 am", "1:00"], "k": "1:00 a.m.", "t": "s"}, {"n": 136, "p": "Write the time in digits: Es la una de la tarde.", "a": ["1:00 p.m.", "1:00 pm", "1 pm", "1:00"], "k": "1:00 p.m.", "t": "s"}]}, {"title": "Parte 10: Subject Pronouns", "ins": "Write the one Spanish subject pronoun that fits.", "passage": null, "qs": [{"n": 137, "p": "Write the subject pronoun that replaces: Ana y yo", "a": ["nosotros"], "k": "nosotros", "t": "s"}, {"n": 138, "p": "Write the subject pronoun that replaces: Pedro", "a": ["él"], "k": "él", "t": "s"}, {"n": 139, "p": "Write the subject pronoun that replaces: Carmen", "a": ["ella"], "k": "ella", "t": "s"}, {"n": 140, "p": "Write the subject pronoun that replaces: Luis y Marta", "a": ["ellos"], "k": "ellos", "t": "s"}, {"n": 141, "p": "Write the subject pronoun that replaces: Rosa y Carmen", "a": ["ellas"], "k": "ellas", "t": "s"}, {"n": 142, "p": "Write the subject pronoun that replaces: el profesor", "a": ["él"], "k": "él", "t": "s"}, {"n": 143, "p": "Write the subject pronoun that replaces: las estudiantes", "a": ["ellas"], "k": "ellas", "t": "s"}, {"n": 144, "p": "Write the subject pronoun that replaces: tú y yo", "a": ["nosotros"], "k": "nosotros", "t": "s"}, {"n": 145, "p": "Write the subject pronoun that replaces: mi mamá y mi papá", "a": ["ellos"], "k": "ellos", "t": "s"}, {"n": 146, "p": "Write the subject pronoun that replaces: el perro", "a": ["él"], "k": "él", "t": "s"}, {"n": 147, "p": "Write the correct pronoun: used with a friend or classmate (singular, informal).", "a": ["tú"], "k": "tú", "t": "s"}, {"n": 148, "p": "Write the correct pronoun: used to show respect to an adult (singular).", "a": ["usted"], "k": "usted", "t": "s"}, {"n": 149, "p": "Write the correct pronoun: used to talk to a group of people in Latin America (informal).", "a": ["ustedes"], "k": "ustedes", "t": "s"}, {"n": 150, "p": "Write the correct pronoun: used to talk to a group of people in Latin America (formal).", "a": ["ustedes"], "k": "ustedes", "t": "s"}, {"n": 151, "p": "Write the correct pronoun: used to talk to a group of people in Spain (informal).", "a": ["vosotros"], "k": "vosotros", "t": "s"}, {"n": 152, "p": "Write the correct pronoun: used to talk to a group of people in Spain (formal).", "a": ["ustedes"], "k": "ustedes", "t": "s"}, {"n": 153, "p": "Write the subject pronoun that replaces: Pedro y tú (Latin America)", "a": ["ustedes"], "k": "ustedes", "t": "s"}]}, {"title": "Parte 11: Ser and Estar", "ins": "Write the conjugated form.", "passage": null, "qs": [{"n": 154, "p": "Conjugate in the present tense: Yo / ser", "a": ["Yo soy", "soy"], "k": "soy", "t": "s"}, {"n": 155, "p": "Conjugate in the present tense: Tú / ser", "a": ["Tú eres", "eres"], "k": "eres", "t": "s"}, {"n": 156, "p": "Conjugate in the present tense: Él / ser", "a": ["Él es", "es"], "k": "es", "t": "s"}, {"n": 157, "p": "Conjugate in the present tense: Nosotros / ser", "a": ["Nosotros somos", "somos"], "k": "somos", "t": "s"}, {"n": 158, "p": "Conjugate in the present tense: Ellas / ser", "a": ["Ellas son", "son"], "k": "son", "t": "s"}, {"n": 159, "p": "Conjugate in the present tense: Pedro y Luis / ser", "a": ["Pedro y Luis son", "son"], "k": "son", "t": "s"}, {"n": 160, "p": "Conjugate in the present tense: Yo / estar", "a": ["Yo estoy", "estoy"], "k": "estoy", "t": "s"}, {"n": 161, "p": "Conjugate in the present tense: Tú / estar", "a": ["Tú estás", "estás"], "k": "estás", "t": "s"}, {"n": 162, "p": "Conjugate in the present tense: Él / estar", "a": ["Él está", "está"], "k": "está", "t": "s"}, {"n": 163, "p": "Conjugate in the present tense: Usted / estar", "a": ["Usted está", "está"], "k": "está", "t": "s"}, {"n": 164, "p": "Conjugate in the present tense: Ellos / estar", "a": ["Ellos están", "están"], "k": "están", "t": "s"}, {"n": 165, "p": "Conjugate in the present tense: Ustedes / estar", "a": ["Ustedes están", "están"], "k": "están", "t": "s"}]}, {"title": "Parte 12: Regular -ar, -er, and -ir Verbs", "ins": "Conjugate each verb for the subject in the present tense.", "passage": null, "qs": [{"n": 166, "p": "Conjugate in the present tense: Yo / vivir", "a": ["Yo vivo", "vivo"], "k": "vivo", "t": "s"}, {"n": 167, "p": "Conjugate in the present tense: Yo / aprender", "a": ["Yo aprendo", "aprendo"], "k": "aprendo", "t": "s"}, {"n": 168, "p": "Conjugate in the present tense: Tú y yo / comer", "a": ["Tú y yo comemos", "comemos"], "k": "comemos", "t": "s"}, {"n": 169, "p": "Conjugate in the present tense: Marta y yo / bailar", "a": ["Marta y yo bailamos", "bailamos"], "k": "bailamos", "t": "s"}, {"n": 170, "p": "Conjugate in the present tense: Ellos / cocinar", "a": ["Ellos cocinan", "cocinan"], "k": "cocinan", "t": "s"}, {"n": 171, "p": "Conjugate in the present tense: Ella / enseñar", "a": ["Ella enseña", "enseña"], "k": "enseña", "t": "s"}, {"n": 172, "p": "Conjugate in the present tense: Yo / escribir", "a": ["Yo escribo", "escribo"], "k": "escribo", "t": "s"}, {"n": 173, "p": "Conjugate in the present tense: Tú / ayudar", "a": ["Tú ayudas", "ayudas"], "k": "ayudas", "t": "s"}, {"n": 174, "p": "Conjugate in the present tense: Usted / correr", "a": ["Usted corre", "corre"], "k": "corre", "t": "s"}, {"n": 175, "p": "Conjugate in the present tense: Yo / cantar", "a": ["Yo canto", "canto"], "k": "canto", "t": "s"}, {"n": 176, "p": "Conjugate in the present tense: Nosotros / usar", "a": ["Nosotros usamos", "usamos"], "k": "usamos", "t": "s"}, {"n": 177, "p": "Conjugate in the present tense: Yo / descansar", "a": ["Yo descanso", "descanso"], "k": "descanso", "t": "s"}, {"n": 178, "p": "Conjugate in the present tense: Usted / limpiar", "a": ["Usted limpia", "limpia"], "k": "limpia", "t": "s"}, {"n": 179, "p": "Conjugate in the present tense: Tú / bailar", "a": ["Tú bailas", "bailas"], "k": "bailas", "t": "s"}, {"n": 180, "p": "Conjugate in the present tense: Ella / escuchar", "a": ["Ella escucha", "escucha"], "k": "escucha", "t": "s"}, {"n": 181, "p": "Conjugate in the present tense: Ellas / mirar", "a": ["Ellas miran", "miran"], "k": "miran", "t": "s"}, {"n": 182, "p": "Conjugate in the present tense: Ella / vivir", "a": ["Ella vive", "vive"], "k": "vive", "t": "s"}, {"n": 183, "p": "Conjugate in the present tense: Nosotros / caminar", "a": ["Nosotros caminamos", "caminamos"], "k": "caminamos", "t": "s"}, {"n": 184, "p": "Conjugate in the present tense: Ustedes / beber", "a": ["Ustedes beben", "beben"], "k": "beben", "t": "s"}, {"n": 185, "p": "Conjugate in the present tense: Tú / beber", "a": ["Tú bebes", "bebes"], "k": "bebes", "t": "s"}, {"n": 186, "p": "Conjugate in the present tense: Los estudiantes / vivir", "a": ["Los estudiantes viven", "viven"], "k": "viven", "t": "s"}, {"n": 187, "p": "Conjugate in the present tense: Ustedes / nadar", "a": ["Ustedes nadan", "nadan"], "k": "nadan", "t": "s"}, {"n": 188, "p": "Conjugate in the present tense: Él / dibujar", "a": ["Él dibuja", "dibuja"], "k": "dibuja", "t": "s"}, {"n": 189, "p": "Conjugate in the present tense: Ella / comprender", "a": ["Ella comprende", "comprende"], "k": "comprende", "t": "s"}, {"n": 190, "p": "Conjugate in the present tense: Nosotros / correr", "a": ["Nosotros corremos", "corremos"], "k": "corremos", "t": "s"}, {"n": 191, "p": "Conjugate in the present tense: Nosotros / compartir", "a": ["Nosotros compartimos", "compartimos"], "k": "compartimos", "t": "s"}, {"n": 192, "p": "Conjugate in the present tense: Yo / comer", "a": ["Yo como", "como"], "k": "como", "t": "s"}, {"n": 193, "p": "Conjugate in the present tense: Tú / abrir", "a": ["Tú abres", "abres"], "k": "abres", "t": "s"}, {"n": 194, "p": "Conjugate in the present tense: Ella / compartir", "a": ["Ella comparte", "comparte"], "k": "comparte", "t": "s"}, {"n": 195, "p": "Conjugate in the present tense: Ellos / vender", "a": ["Ellos venden", "venden"], "k": "venden", "t": "s"}, {"n": 196, "p": "Conjugate in the present tense: Ellos / escribir", "a": ["Ellos escriben", "escriben"], "k": "escriben", "t": "s"}, {"n": 197, "p": "Conjugate in the present tense: Ustedes / abrir", "a": ["Ustedes abren", "abren"], "k": "abren", "t": "s"}]}, {"title": "Parte 13: Ir and Tener", "ins": "Conjugate each verb for the subject in the present tense.", "passage": null, "qs": [{"n": 198, "p": "Conjugate in the present tense: Él / ir", "a": ["Él va", "va"], "k": "va", "t": "s"}, {"n": 199, "p": "Conjugate in the present tense: Ella / ir", "a": ["Ella va", "va"], "k": "va", "t": "s"}, {"n": 200, "p": "Conjugate in the present tense: Ellos / ir", "a": ["Ellos van", "van"], "k": "van", "t": "s"}, {"n": 201, "p": "Conjugate in the present tense: Ellas / ir", "a": ["Ellas van", "van"], "k": "van", "t": "s"}, {"n": 202, "p": "Conjugate in the present tense: Usted / ir", "a": ["Usted va", "va"], "k": "va", "t": "s"}, {"n": 203, "p": "Conjugate in the present tense: Vosotros / ir", "a": ["Vosotros vais", "vais"], "k": "vais", "t": "s"}, {"n": 204, "p": "Conjugate in the present tense: Ella / tener", "a": ["Ella tiene", "tiene"], "k": "tiene", "t": "s"}, {"n": 205, "p": "Conjugate in the present tense: Usted / tener", "a": ["Usted tiene", "tiene"], "k": "tiene", "t": "s"}, {"n": 206, "p": "Conjugate in the present tense: Ustedes / tener", "a": ["Ustedes tienen", "tienen"], "k": "tienen", "t": "s"}, {"n": 207, "p": "Conjugate in the present tense: Ellas / tener", "a": ["Ellas tienen", "tienen"], "k": "tienen", "t": "s"}, {"n": 208, "p": "Conjugate in the present tense: Vosotros / tener", "a": ["Vosotros tenéis", "tenéis"], "k": "tenéis", "t": "s"}, {"n": 209, "p": "Conjugate in the present tense: Ana y yo / tener", "a": ["Ana y yo tenemos", "tenemos"], "k": "tenemos", "t": "s"}, {"n": 210, "p": "Conjugate in the present tense: Pedro y Luis / tener", "a": ["Pedro y Luis tienen", "tienen"], "k": "tienen", "t": "s"}]}, {"title": "Parte 14: Tener Expressions", "ins": "Write the English meaning of each expression or sentence.", "passage": null, "qs": [{"n": 211, "p": "Write in English: tener sed", "a": ["to be thirsty"], "k": "to be thirsty", "t": "e"}, {"n": 212, "p": "Write in English: tener calor", "a": ["to be hot", "to be warm"], "k": "to be hot", "t": "e"}, {"n": 213, "p": "Write in English: tener razón", "a": ["to be right"], "k": "to be right", "t": "e"}, {"n": 214, "p": "Write in English: tener miedo", "a": ["to be afraid", "to be scared"], "k": "to be afraid", "t": "e"}, {"n": 215, "p": "Write in English: tener prisa", "a": ["to be in a hurry"], "k": "to be in a hurry", "t": "e"}, {"n": 216, "p": "Write in English: tener que", "a": ["to have to"], "k": "to have to", "t": "e"}, {"n": 217, "p": "Translate to English: Ella tiene sed.", "a": ["She is thirsty.", "She's thirsty."], "k": "She is thirsty.", "t": "e"}, {"n": 218, "p": "Translate to English: Nosotros tenemos calor.", "a": ["We are hot.", "We're hot.", "We are warm.", "We're warm."], "k": "We are hot.", "t": "e"}, {"n": 219, "p": "Translate to English: Yo tengo miedo.", "a": ["I am afraid.", "I'm afraid.", "I am scared.", "I'm scared."], "k": "I am afraid.", "t": "e"}, {"n": 220, "p": "Translate to English: Ellos tienen prisa.", "a": ["They are in a hurry.", "They're in a hurry."], "k": "They are in a hurry.", "t": "e"}, {"n": 221, "p": "Translate to English: Marta tiene quince años.", "a": ["Marta is 15 years old.", "Marta is fifteen years old."], "k": "Marta is 15 years old.", "t": "e"}, {"n": 222, "p": "Translate to English: Nosotros tenemos que estudiar.", "a": ["We have to study.", "We must study.", "We need to study."], "k": "We have to study.", "t": "e"}]}, {"title": "Parte 15: Question Words", "ins": "Write the English meaning of each question word. For the fill-in-the-blank items, include accent marks and ¿ ?. REMEMBER ACCENT MARKS!", "passage": null, "qs": [{"n": 223, "p": "Write in English: ¿Qué?", "a": ["What?"], "k": "What?", "t": "e"}, {"n": 224, "p": "Write in English: ¿Cuándo?", "a": ["When?"], "k": "When?", "t": "e"}, {"n": 225, "p": "Write in English: ¿Dónde?", "a": ["Where?"], "k": "Where?", "t": "e"}, {"n": 226, "p": "Write in English: ¿Cómo?", "a": ["How?"], "k": "How?", "t": "e"}, {"n": 227, "p": "Write in English: ¿Cuánto?", "a": ["How much?", "how much?", "how many?"], "k": "How much?", "t": "e"}, {"n": 228, "p": "Write in English: ¿Cuál?", "a": ["Which?", "which?", "what?"], "k": "Which?", "t": "e"}, {"n": 229, "p": "Fill in the blank with a question word: ¿___ años tienes?", "a": ["cuántos"], "k": "cuántos", "t": "s"}, {"n": 230, "p": "Fill in the blank with a question word: ¿___ se llama la profesora?", "a": ["cómo"], "k": "cómo", "t": "s"}]}, {"title": "Parte 16: Gustar in Sentences", "ins": "Translate each sentence into English or complete it.", "passage": null, "qs": [{"n": 231, "p": "Translate to English: Me gusta bailar.", "a": ["I like to dance.", "I like dancing."], "k": "I like to dance.", "t": "e"}, {"n": 232, "p": "Translate to English: Me gustan los libros.", "a": ["I like the books.", "I like books."], "k": "I like the books.", "t": "e"}, {"n": 233, "p": "Translate to English: Me gusta el país.", "a": ["I like the country.", "I like the countries."], "k": "I like the country.", "t": "e"}, {"n": 234, "p": "Translate to English: Me gustan los gatos.", "a": ["I like cats.", "I like the cats."], "k": "I like cats.", "t": "e"}, {"n": 235, "p": "Translate to English: Me gusta viajar.", "a": ["I like to travel.", "I like traveling.", "I like travelling."], "k": "I like to travel.", "t": "e"}, {"n": 236, "p": "Translate to English: Me gusta el río.", "a": ["I like the river."], "k": "I like the river.", "t": "e"}, {"n": 237, "p": "Fill in the blank (gusta or gustan): Me ___ las tiendas.", "a": ["gustan"], "k": "gustan", "t": "s"}, {"n": 238, "p": "Fill in the blank (gusta or gustan): Me ___ correr.", "a": ["gusta"], "k": "gusta", "t": "s"}, {"n": 239, "p": "Fill in the blank (gusta or gustan): Me ___ el parque.", "a": ["gusta"], "k": "gusta", "t": "s"}]}, {"title": "Parte 17: Pronunciation (R Sounds)", "ins": "Write one word: flap, trill, or retroflex.", "passage": null, "qs": [{"n": 240, "p": "Name the r sound in the Spanish word “pero” (flap, trill, or retroflex).", "a": ["flap", "tap"], "k": "flap", "t": "s"}, {"n": 241, "p": "Name the r sound in the Spanish word “carro” (flap, trill, or retroflex).", "a": ["trill"], "k": "trill", "t": "s"}, {"n": 242, "p": "Name the r sound in the English word “red” (flap, trill, or retroflex).", "a": ["retroflex"], "k": "retroflex", "t": "s"}, {"n": 243, "p": "Name the r sound in the Spanish word “rosa” (flap, trill, or retroflex).", "a": ["trill"], "k": "trill", "t": "s"}, {"n": 244, "p": "Name the r sound in the Spanish word “cara” (flap, trill, or retroflex).", "a": ["flap", "tap"], "k": "flap", "t": "s"}, {"n": 245, "p": "Name the r sound in the Spanish word “río” (flap, trill, or retroflex).", "a": ["trill"], "k": "trill", "t": "s"}]}, {"title": "Parte 18: Simple IPA", "ins": "Choose the letter of the correct IPA symbol. There is one question for each symbol.", "passage": null, "qs": [{"n": 246, "p": "Choose the correct IPA symbol for the word “ella” in Spanish.", "a": ["a", "Glide [ j ]", "glide", "j"], "k": "a. Glide [ j ]", "t": "s", "o": ["Glide [ j ]", "Lateral liquid [ l ]", "Trill [ r ]", "Voiceless alveopalatal fricative [ ʃ ]", "Voiced alveopalatal affricate [ dʒ ]"]}, {"n": 247, "p": "Choose the correct IPA symbol for the first sound of the Spanish word “luna”.", "a": ["b", "Lateral liquid [ l ]", "lateral liquid", "lateral", "l"], "k": "b. Lateral liquid [ l ]", "t": "s", "o": ["Glide [ j ]", "Lateral liquid [ l ]", "Trill [ r ]", "Voiceless alveopalatal fricative [ ʃ ]", "Voiced alveopalatal affricate [ dʒ ]"]}, {"n": 248, "p": "Choose the correct IPA symbol for the “rr” in the Spanish word “carro”.", "a": ["c", "Trill [ r ]", "trill", "r"], "k": "c. Trill [ r ]", "t": "s", "o": ["Glide [ j ]", "Lateral liquid [ l ]", "Trill [ r ]", "Voiceless alveopalatal fricative [ ʃ ]", "Voiced alveopalatal affricate [ dʒ ]"]}, {"n": 249, "p": "Choose the correct IPA symbol for the “ll” in the Spanish word “amarillo” as pronounced in Argentina and Uruguay.", "a": ["d", "Voiceless alveopalatal fricative [ ʃ ]", "voiceless alveopalatal fricative", "fricative", "ʃ"], "k": "d. Voiceless alveopalatal fricative [ ʃ ]", "t": "s", "o": ["Glide [ j ]", "Lateral liquid [ l ]", "Trill [ r ]", "Voiceless alveopalatal fricative [ ʃ ]", "Voiced alveopalatal affricate [ dʒ ]"]}, {"n": 250, "p": "Some speakers say “yo” almost like the “j” and the “dge” in English “judge”. Which symbol represents that in IPA?", "a": ["e", "Voiced alveopalatal affricate [ dʒ ]", "voiced alveopalatal affricate", "affricate", "dʒ"], "k": "e. Voiced alveopalatal affricate [ dʒ ]", "t": "s", "o": ["Glide [ j ]", "Lateral liquid [ l ]", "Trill [ r ]", "Voiceless alveopalatal fricative [ ʃ ]", "Voiced alveopalatal affricate [ dʒ ]"]}]}, {"title": "Parte 19: Partido de tenis", "ins": "Write one Spanish pronoun.", "passage": null, "qs": [{"n": 251, "p": "Write the pronoun response to: tú", "a": ["yo"], "k": "yo", "t": "s"}, {"n": 252, "p": "Write the pronoun response to: ella", "a": ["ella"], "k": "ella", "t": "s"}, {"n": 253, "p": "Write the pronoun response to: usted", "a": ["yo"], "k": "yo", "t": "s"}, {"n": 254, "p": "Write the pronoun response to: ustedes", "a": ["nosotros"], "k": "nosotros", "t": "s"}, {"n": 255, "p": "Write the pronoun response to: él", "a": ["él"], "k": "él", "t": "s"}, {"n": 256, "p": "Write the pronoun response to: yo", "a": ["tú"], "k": "tú", "t": "s"}, {"n": 257, "p": "Write the pronoun response to: nosotros", "a": ["ustedes", "vosotros"], "k": "ustedes", "t": "s"}, {"n": 258, "p": "Write the pronoun response to: ellos", "a": ["ellos"], "k": "ellos", "t": "s"}, {"n": 259, "p": "Write the pronoun response to: vosotros", "a": ["nosotros"], "k": "nosotros", "t": "s"}]}, {"title": "Parte 20: Reading — Un diálogo", "ins": "Read the dialogue, then answer each question with a short answer.", "passage": ["ANA: Hola, Luis. ¿Cómo estás?", "LUIS: Estoy cansado. Tengo un examen de historia hoy.", "ANA: ¡Yo también! Mi examen es a las dos de la tarde. ¿Y tu examen?", "LUIS: Es a las diez de la mañana. Después voy a la biblioteca.", "ANA: Yo voy al gimnasio con mi hermana. ¡Buena suerte!", "LUIS: Gracias. ¡Hasta luego!"], "qs": [{"n": 260, "p": "¿Cómo está Luis?", "a": ["cansado", "está cansado", "Luis está cansado"], "k": "cansado", "t": "s"}, {"n": 261, "p": "¿Qué clase es el examen?", "a": ["historia", "de historia", "el examen de historia", "es de historia", "la clase de historia"], "k": "historia", "t": "s"}, {"n": 262, "p": "¿A qué hora es el examen de Ana?", "a": ["a las dos de la tarde", "a las dos", "las dos", "dos", "a las 2", "2:00"], "k": "a las dos de la tarde", "t": "s"}, {"n": 263, "p": "¿Adónde va Luis después?", "a": ["a la biblioteca", "la biblioteca", "va a la biblioteca", "Luis va a la biblioteca"], "k": "a la biblioteca", "t": "s"}, {"n": 264, "p": "¿Con quién va Ana al gimnasio?", "a": ["con su hermana", "con la hermana de Ana", "su hermana", "con mi hermana", "con hermana", "con ella"], "k": "con su hermana", "t": "s"}, {"n": 265, "p": "Write in English what “Buena suerte” means.", "a": ["good luck"], "k": "good luck", "t": "e"}, {"n": 266, "p": "¿Quién tiene el examen primero (first)?", "a": ["Luis"], "k": "Luis", "t": "s"}, {"n": 267, "p": "Write the verb in the dialogue that means “I have”.", "a": ["tengo"], "k": "tengo", "t": "s"}]}]};
+// Question banks for both versions (en = English->Spanish, es = Spanish->English)
+// Updated to match SPAN_1_Study_Packet_Fall_26_v04_Spanish_Words v07.docx (258 items, numbered 1-17 and 17-257)
+const V={
+en:[
+  {title:"Parte 1: Greetings and Polite Expressions",ins:"Include accent marks and ¿ ¡ marks.",passage:null,qs:[
+    {n:1,p:"Cómo se dice en español: Good morning.",a:["Buenos días"],k:"Buenos días",t:"s"},
+    {n:2,p:"Cómo se dice en español: Good afternoon.",a:["Buenas tardes"],k:"Buenas tardes",t:"s"},
+    {n:3,p:"Cómo se dice en español: Good night.",a:["Buenas noches"],k:"Buenas noches",t:"s"},
+    {n:4,p:"Cómo se dice en español: See you later.",a:["Hasta luego"],k:"Hasta luego",t:"s"},
+    {n:5,p:"Cómo se dice en español: Please.",a:["Por favor"],k:"Por favor",t:"s"},
+    {n:6,p:"Cómo se dice en español: Thank you.",a:["Gracias"],k:"Gracias",t:"s"},
+    {n:7,p:"Cómo se dice en español: You’re welcome.",a:["De nada"],k:"De nada",t:"s"},
+    {n:8,p:"Cómo se dice en español: What is your name? (formal, to a teacher)",a:["¿Cómo se llama usted?"],k:"¿Cómo se llama usted?",t:"s"},
+    {n:9,p:"Cómo se dice en español: What is your name? (informal, to a classmate)",a:["¿Cómo te llamas?"],k:"¿Cómo te llamas?",t:"s"},
+    {n:10,p:"Cómo se dice en español: How are you? (formal)",a:["¿Cómo está usted?"],k:"¿Cómo está usted?",t:"s"},
+    {n:11,p:"Cómo se dice en español: How are you? (informal)",a:["¿Cómo estás?"],k:"¿Cómo estás?",t:"s"},
+    {n:12,p:"Cómo se dice en español: My name is Ana. (llamar)",a:["Me llamo Ana"],k:"Me llamo Ana",t:"s"},
+    {n:13,p:"Cómo se dice en español: My name is Ana. (Mi nombre)",a:["Mi nombre es Ana"],k:"Mi nombre es Ana",t:"s"},
+    {n:14,p:"Cómo se dice en español: I am fine, thanks.",a:["Estoy bien, gracias"],k:"Estoy bien, gracias",t:"s"},
+    {n:15,p:"Cómo se dice en español: And you? (informal)",a:["¿Y tú?"],k:"¿Y tú?",t:"s"},
+    {n:16,p:"Cómo se dice en español: And you? (formal)",a:["¿Y usted?"],k:"¿Y usted?",t:"s"},
+    {n:17,p:"Cómo se dice en español: Me too!",a:["¡Yo también!","Yo también"],k:"¡Yo también!",t:"s"}
+  ]},
+  {title:"Parte 2: Vocabulary — Days, Months, and Time Words",ins:"Write nouns with el, la, los, or las. Include accent marks and the ñ.",passage:null,qs:[
+    {n:17,p:"Cómo se dice en español: Sunday",a:["el domingo"],k:"el domingo",t:"s"},
+    {n:18,p:"Cómo se dice en español: Thursday",a:["el jueves"],k:"el jueves",t:"s"},
+    {n:19,p:"Cómo se dice en español: Friday",a:["el viernes"],k:"el viernes",t:"s"},
+    {n:20,p:"Cómo se dice en español: January",a:["enero","el enero"],k:"enero",t:"s"},
+    {n:21,p:"Cómo se dice en español: February",a:["febrero","el febrero"],k:"febrero",t:"s"},
+    {n:22,p:"Cómo se dice en español: March",a:["marzo","el marzo"],k:"marzo",t:"s"},
+    {n:23,p:"Cómo se dice en español: April",a:["abril","el abril"],k:"abril",t:"s"},
+    {n:24,p:"Cómo se dice en español: May",a:["mayo","el mayo"],k:"mayo",t:"s"},
+    {n:25,p:"Cómo se dice en español: September",a:["septiembre","el septiembre"],k:"septiembre",t:"s"},
+    {n:26,p:"Cómo se dice en español: November",a:["noviembre","el noviembre"],k:"noviembre",t:"s"},
+    {n:27,p:"Cómo se dice en español: December",a:["diciembre","el diciembre"],k:"diciembre",t:"s"},
+    {n:28,p:"Cómo se dice en español: month",a:["el mes"],k:"el mes",t:"s"},
+    {n:29,p:"Cómo se dice en español: tomorrow",a:["mañana"],k:"mañana",t:"s"},
+    {n:30,p:"Cómo se dice en español: year",a:["el año"],k:"el año",t:"s"}
+  ]},
+  {title:"Parte 3: Vocabulary — School and Classroom",ins:"Write nouns with el, la, los, or las. Include accent marks and the ñ.",passage:null,qs:[
+    {n:31,p:"Cómo se dice en español: pen",a:["el bolígrafo"],k:"el bolígrafo",t:"s"},
+    {n:32,p:"Write in English: el reloj",a:["clock","watch"],k:"clock",t:"e"},
+    {n:33,p:"Cómo se dice en español: homework",a:["la tarea"],k:"la tarea",t:"s"},
+    {n:34,p:"Write in English: el examen",a:["test","exam"],k:"test",t:"e"},
+    {n:35,p:"Cómo se dice en español: class",a:["la clase"],k:"la clase",t:"s"},
+    {n:36,p:"Cómo se dice en español: word",a:["la palabra"],k:"la palabra",t:"s"},
+    {n:37,p:"Cómo se dice en español: page",a:["la página"],k:"la página",t:"s"},
+    {n:38,p:"Write in English: la pregunta",a:["question"],k:"question",t:"e"},
+    {n:39,p:"Write in English: la computadora",a:["computer"],k:"computer",t:"e"},
+    {n:40,p:"Cómo se dice en español: map",a:["el mapa"],k:"el mapa",t:"s"},
+    {n:41,p:"Write in English: la calculadora",a:["calculator"],k:"calculator",t:"e"},
+    {n:42,p:"Cómo se dice en español: dictionary",a:["el diccionario"],k:"el diccionario",t:"s"},
+    {n:43,p:"Write in English: el proyecto",a:["project"],k:"project",t:"e"},
+    {n:44,p:"Cómo se dice en español: student",a:["el estudiante","la estudiante"],k:"el estudiante",t:"s"},
+    {n:45,p:"Two words that sound alike and mean the same thing in two different languages are called ______. (answer in English)",a:["cognates","cognate"],k:"cognates",t:"e"},
+    {n:46,p:"Dos palabras que suenan parecido y significan lo mismo en dos idiomas diferentes se llaman ______. (cómo se dice en español)",a:["cognados","cognado"],k:"cognados",t:"s"}
+  ]},
+  {title:"Parte 4: Vocabulary — People and Family",ins:"Write nouns with el, la, los, or las. Include accent marks and the ñ.",passage:null,qs:[
+    {n:47,p:"Cómo se dice en español: sister",a:["la hermana"],k:"la hermana",t:"s"},
+    {n:48,p:"Cómo se dice en español: son (hijo)",a:["el hijo"],k:"el hijo",t:"s"},
+    {n:49,p:"Cómo se dice en español: daughter (hija)",a:["la hija"],k:"la hija",t:"s"},
+    {n:50,p:"Write in English: el chico",a:["boy"],k:"boy",t:"e"},
+    {n:51,p:"Cómo se dice en español: girl (niña)",a:["la niña"],k:"la niña",t:"s"}
+  ]},
+  {title:"Parte 5: Vocabulary — Feelings and Colors",ins:"Include both forms when the answer has (a). Include accent marks.",passage:null,qs:[
+    {n:52,p:"Cómo se dice en español: tired",a:["cansado","cansada","cansado(a)"],k:"cansado",t:"s"},
+    {n:53,p:"Cómo se dice en español: calm",a:["tranquilo","tranquila","tranquilo(a)"],k:"tranquilo",t:"s"},
+    {n:54,p:"Cómo se dice en español: excited",a:["emocionado","emocionada","emocionado(a)"],k:"emocionado",t:"s"},
+    {n:55,p:"Write in English: enfermo(a)",a:["sick"],k:"sick",t:"e"},
+    {n:56,p:"Cómo se dice en español: well",a:["bien"],k:"bien",t:"s"},
+    {n:57,p:"Cómo se dice en español: bad",a:["mal"],k:"mal",t:"s"},
+    {n:58,p:"Cómo se dice en español: red",a:["rojo","roja","rojo(a)","rojo/roja"],k:"rojo",t:"s"},
+    {n:59,p:"Cómo se dice en español: blue",a:["azul"],k:"azul",t:"s"},
+    {n:60,p:"Cómo se dice en español: green",a:["verde"],k:"verde",t:"s"},
+    {n:61,p:"Cómo se dice en español: yellow",a:["amarillo","amarilla","amarillo(a)","amarillo/amarilla"],k:"amarillo",t:"s"},
+    {n:62,p:"Cómo se dice en español: black",a:["negro","negra","negro(a)","negro/negra"],k:"negro",t:"s"},
+    {n:63,p:"Cómo se dice en español: white",a:["blanco","blanca","blanco(a)","blanco/blanca"],k:"blanco",t:"s"},
+    {n:64,p:"Cómo se dice en español: gray",a:["gris"],k:"gris",t:"s"},
+    {n:65,p:"Cómo se dice en español: orange",a:["anaranjado","anaranjada","anaranjado(a)","anaranjado/anaranjada","naranja"],k:"anaranjado",t:"s"},
+    {n:66,p:"Cómo se dice en español: purple",a:["morado","morada","morado(a)","morado/morada","púrpura"],k:"morado",t:"s"},
+    {n:67,p:"Cómo se dice en español: pink",a:["rosa"],k:"rosa",t:"s"},
+    {n:68,p:"Cómo se dice en español: brown",a:["café","marrón"],k:"café",t:"s"}
+  ]},
+  {title:"Parte 6: Vocabulary — Places",ins:"Write nouns with el, la, los, or las. Include accent marks and the ñ.",passage:null,qs:[
+    {n:69,p:"Write in English: el museo",a:["museum"],k:"museum",t:"e"},
+    {n:70,p:"Cómo se dice en español: house",a:["la casa"],k:"la casa",t:"s"},
+    {n:71,p:"Cómo se dice en español: library",a:["la biblioteca"],k:"la biblioteca",t:"s"},
+    {n:72,p:"Cómo se dice en español: bookstore",a:["la librería"],k:"la librería",t:"s"},
+    {n:73,p:"Cómo se dice en español: school",a:["la escuela"],k:"la escuela",t:"s"},
+    {n:74,p:"Cómo se dice en español: beach",a:["la playa"],k:"la playa",t:"s"}
+  ]},
+  {title:"Parte 7: Vocabulary — Verbs",ins:"Write each verb in Spanish (the infinitive).",passage:null,qs:[
+    {n:75,p:"Cómo se dice en español: to dance",a:["bailar"],k:"bailar",t:"s"},
+    {n:76,p:"Cómo se dice en español: to listen",a:["escuchar"],k:"escuchar",t:"s"},
+    {n:77,p:"Cómo se dice en español: to walk",a:["caminar"],k:"caminar",t:"s"},
+    {n:78,p:"Cómo se dice en español: to run",a:["correr"],k:"correr",t:"s"},
+    {n:79,p:"Cómo se dice en español: to eat",a:["comer"],k:"comer",t:"s"},
+    {n:80,p:"Cómo se dice en español: to write",a:["escribir"],k:"escribir",t:"s"},
+    {n:81,p:"Cómo se dice en español: to understand",a:["comprender"],k:"comprender",t:"s"},
+    {n:82,p:"Cómo se dice en español: to need",a:["necesitar"],k:"necesitar",t:"s"},
+    {n:83,p:"Cómo se dice en español: to clean",a:["limpiar"],k:"limpiar",t:"s"},
+    {n:84,p:"Cómo se dice en español: to watch (mirar)",a:["mirar"],k:"mirar",t:"s"},
+    {n:85,p:"Cómo se dice en español: to rest",a:["descansar"],k:"descansar",t:"s"},
+    {n:86,p:"Cómo se dice en español: to answer",a:["contestar","responder"],k:"contestar",t:"s"},
+    {n:87,p:"Cómo se dice en español: to visit",a:["visitar"],k:"visitar",t:"s"},
+    {n:88,p:"Cómo se dice en español: to speak",a:["hablar"],k:"hablar",t:"s"},
+    {n:89,p:"Cómo se dice en español: to sing",a:["cantar"],k:"cantar",t:"s"},
+    {n:90,p:"Cómo se dice en español: to study",a:["estudiar"],k:"estudiar",t:"s"},
+    {n:91,p:"Cómo se dice en español: to buy",a:["comprar"],k:"comprar",t:"s"},
+    {n:92,p:"Cómo se dice en español: to help",a:["ayudar"],k:"ayudar",t:"s"},
+    {n:93,p:"Cómo se dice en español: to cook",a:["cocinar"],k:"cocinar",t:"s"},
+    {n:94,p:"Cómo se dice en español: to call",a:["llamar"],k:"llamar",t:"s"},
+    {n:95,p:"Cómo se dice en español: to prepare",a:["preparar"],k:"preparar",t:"s"},
+    {n:96,p:"Cómo se dice en español: to work",a:["trabajar"],k:"trabajar",t:"s"},
+    {n:97,p:"Cómo se dice en español: to travel",a:["viajar"],k:"viajar",t:"s"},
+    {n:98,p:"Cómo se dice en español: to read",a:["leer"],k:"leer",t:"s"},
+    {n:99,p:"Cómo se dice en español: to live",a:["vivir"],k:"vivir",t:"s"},
+    {n:100,p:"Cómo se dice en español: to learn",a:["aprender"],k:"aprender",t:"s"},
+    {n:101,p:"Cómo se dice en español: to drink",a:["beber"],k:"beber",t:"s"},
+    {n:102,p:"Cómo se dice en español: to swim",a:["nadar"],k:"nadar",t:"s"}
+  ]},
+  {title:"Parte 8: Numbers",ins:"Write each number as digits.",passage:null,qs:[
+    {n:103,p:"Write the number as digits: diecisiete",a:["17"],k:"17",t:"s"},
+    {n:104,p:"Write the number as digits: veintiocho",a:["28"],k:"28",t:"s"},
+    {n:105,p:"Write the number as digits: cuarenta y tres",a:["43"],k:"43",t:"s"},
+    {n:106,p:"Write the number as digits: cincuenta y seis",a:["56"],k:"56",t:"s"},
+    {n:107,p:"Write the number as digits: setenta y dos",a:["72"],k:"72",t:"s"},
+    {n:108,p:"Write the number as digits: ochenta y cinco",a:["85"],k:"85",t:"s"},
+    {n:109,p:"Write the number as digits: noventa y uno",a:["91"],k:"91",t:"s"},
+    {n:110,p:"Write the number as digits: cien",a:["100"],k:"100",t:"s"},
+    {n:111,p:"Write the number as digits: doscientos quince",a:["215"],k:"215",t:"s"},
+    {n:112,p:"Write the number as digits: trescientos cuarenta",a:["340"],k:"340",t:"s"},
+    {n:113,p:"Write the number as digits: quinientos ochenta y seis",a:["586"],k:"586",t:"s"},
+    {n:114,p:"Write the number as digits: seiscientos setenta y ocho",a:["678"],k:"678",t:"s"},
+    {n:115,p:"Write the number as digits: novecientos cuatro",a:["904"],k:"904",t:"s"},
+    {n:116,p:"Write the number as digits: ciento veintinueve",a:["129"],k:"129",t:"s"},
+    {n:117,p:"Write the number as digits: veintiséis",a:["26"],k:"26",t:"s"},
+    {n:118,p:"Write the number as digits: setenta y nueve",a:["79"],k:"79",t:"s"},
+    {n:119,p:"Write the number as digits: ciento treinta y ocho",a:["138"],k:"138",t:"s"},
+    {n:120,p:"Write the number as digits: setecientos sesenta y cinco",a:["765"],k:"765",t:"s"}
+  ]},
+  {title:"Parte 9: Telling Time",ins:"Write each time in digits, for example: Son las cinco y media = 5:30.",passage:null,qs:[
+    {n:121,p:"Write the time in digits: Son las tres y cuarto.",a:["3:15"],k:"3:15",t:"s"},
+    {n:122,p:"Write the time in digits: Son las cuatro y media.",a:["4:30"],k:"4:30",t:"s"},
+    {n:123,p:"Write the time in digits: Son las siete menos cuarto.",a:["6:45"],k:"6:45",t:"s"},
+    {n:124,p:"Write the time in digits: Es la una y veinte.",a:["1:20"],k:"1:20",t:"s"},
+    {n:125,p:"Write the time in digits: Es la una de la noche.",a:["1:00 a.m.","1:00 am","1 am","1:00"],k:"1:00 a.m.",t:"s"},
+    {n:126,p:"Write the time in digits: Es la una de la tarde.",a:["1:00 p.m.","1:00 pm","1 pm","1:00"],k:"1:00 p.m.",t:"s"}
+  ]},
+  {title:"Parte 10: Subject Pronouns",ins:"Write the one Spanish subject pronoun that fits.",passage:null,qs:[
+    {n:127,p:"Write the subject pronoun that replaces: Ana y yo",a:["nosotros"],k:"nosotros",t:"s"},
+    {n:128,p:"Write the subject pronoun that replaces: Pedro",a:["él"],k:"él",t:"s"},
+    {n:129,p:"Write the subject pronoun that replaces: Carmen",a:["ella"],k:"ella",t:"s"},
+    {n:130,p:"Write the subject pronoun that replaces: Luis y Marta",a:["ellos"],k:"ellos",t:"s"},
+    {n:131,p:"Write the subject pronoun that replaces: Rosa y Carmen",a:["ellas"],k:"ellas",t:"s"},
+    {n:132,p:"Write the subject pronoun that replaces: el profesor",a:["él"],k:"él",t:"s"},
+    {n:133,p:"Write the subject pronoun that replaces: las estudiantes",a:["ellas"],k:"ellas",t:"s"},
+    {n:134,p:"Write the subject pronoun that replaces: tú y yo",a:["nosotros"],k:"nosotros",t:"s"},
+    {n:135,p:"Write the subject pronoun that replaces: mi mamá y mi papá",a:["ellos"],k:"ellos",t:"s"},
+    {n:136,p:"Write the subject pronoun that replaces: el perro",a:["él"],k:"él",t:"s"},
+    {n:137,p:"Write the correct pronoun: used with a friend or classmate (singular, informal).",a:["tú"],k:"tú",t:"s"},
+    {n:138,p:"Write the correct pronoun: used to show respect to an adult (singular).",a:["usted"],k:"usted",t:"s"},
+    {n:139,p:"Write the correct pronoun: used to talk to a group of people in Latin America (informal).",a:["ustedes"],k:"ustedes",t:"s"},
+    {n:140,p:"Write the correct pronoun: used to talk to a group of people in Latin America (formal).",a:["ustedes"],k:"ustedes",t:"s"},
+    {n:141,p:"Write the correct pronoun: used to talk to a group of people in Spain (informal).",a:["vosotros"],k:"vosotros",t:"s"},
+    {n:142,p:"Write the correct pronoun: used to talk to a group of people in Spain (formal).",a:["ustedes"],k:"ustedes",t:"s"},
+    {n:143,p:"Write the subject pronoun that replaces: Pedro y tú (Latin America)",a:["ustedes"],k:"ustedes",t:"s"}
+  ]},
+  {title:"Parte 11: Ser and Estar",ins:"Write the conjugated form.",passage:null,qs:[
+    {n:144,p:"Conjugate in the present tense: Yo / ser",a:["Yo soy","soy"],k:"soy",t:"s"},
+    {n:145,p:"Conjugate in the present tense: Tú / ser",a:["Tú eres","eres"],k:"eres",t:"s"},
+    {n:146,p:"Conjugate in the present tense: Él / ser",a:["Él es","es"],k:"es",t:"s"},
+    {n:147,p:"Conjugate in the present tense: Nosotros / ser",a:["Nosotros somos","somos"],k:"somos",t:"s"},
+    {n:148,p:"Conjugate in the present tense: Ellas / ser",a:["Ellas son","son"],k:"son",t:"s"},
+    {n:149,p:"Conjugate in the present tense: Pedro y Luis / ser",a:["Pedro y Luis son","son"],k:"son",t:"s"},
+    {n:150,p:"Conjugate in the present tense: Yo / estar",a:["Yo estoy","estoy"],k:"estoy",t:"s"},
+    {n:151,p:"Conjugate in the present tense: Tú / estar",a:["Tú estás","estás"],k:"estás",t:"s"},
+    {n:152,p:"Conjugate in the present tense: Él / estar",a:["Él está","está"],k:"está",t:"s"},
+    {n:153,p:"Conjugate in the present tense: Usted / estar",a:["Usted está","está"],k:"está",t:"s"},
+    {n:154,p:"Conjugate in the present tense: Ellos / estar",a:["Ellos están","están"],k:"están",t:"s"},
+    {n:155,p:"Conjugate in the present tense: Ustedes / estar",a:["Ustedes están","están"],k:"están",t:"s"}
+  ]},
+  {title:"Parte 12: Regular -ar, -er, and -ir Verbs",ins:"Conjugate each verb for the subject in the present tense.",passage:null,qs:[
+    {n:156,p:"Conjugate in the present tense: Yo / vivir",a:["Yo vivo","vivo"],k:"vivo",t:"s"},
+    {n:157,p:"Conjugate in the present tense: Yo / aprender",a:["Yo aprendo","aprendo"],k:"aprendo",t:"s"},
+    {n:158,p:"Conjugate in the present tense: Tú y yo / comer",a:["Tú y yo comemos","comemos"],k:"comemos",t:"s"},
+    {n:159,p:"Conjugate in the present tense: Marta y yo / bailar",a:["Marta y yo bailamos","bailamos"],k:"bailamos",t:"s"},
+    {n:160,p:"Conjugate in the present tense: Ellos / cocinar",a:["Ellos cocinan","cocinan"],k:"cocinan",t:"s"},
+    {n:161,p:"Conjugate in the present tense: Ella / enseñar",a:["Ella enseña","enseña"],k:"enseña",t:"s"},
+    {n:162,p:"Conjugate in the present tense: Yo / escribir",a:["Yo escribo","escribo"],k:"escribo",t:"s"},
+    {n:163,p:"Conjugate in the present tense: Tú / ayudar",a:["Tú ayudas","ayudas"],k:"ayudas",t:"s"},
+    {n:164,p:"Conjugate in the present tense: Usted / correr",a:["Usted corre","corre"],k:"corre",t:"s"},
+    {n:165,p:"Conjugate in the present tense: Yo / cantar",a:["Yo canto","canto"],k:"canto",t:"s"},
+    {n:166,p:"Conjugate in the present tense: Nosotros / usar",a:["Nosotros usamos","usamos"],k:"usamos",t:"s"},
+    {n:167,p:"Conjugate in the present tense: Yo / descansar",a:["Yo descanso","descanso"],k:"descanso",t:"s"},
+    {n:168,p:"Conjugate in the present tense: Usted / limpiar",a:["Usted limpia","limpia"],k:"limpia",t:"s"},
+    {n:169,p:"Conjugate in the present tense: Tú / bailar",a:["Tú bailas","bailas"],k:"bailas",t:"s"},
+    {n:170,p:"Conjugate in the present tense: Ella / escuchar",a:["Ella escucha","escucha"],k:"escucha",t:"s"},
+    {n:171,p:"Conjugate in the present tense: Ellas / mirar",a:["Ellas miran","miran"],k:"miran",t:"s"},
+    {n:172,p:"Conjugate in the present tense: Ella / vivir",a:["Ella vive","vive"],k:"vive",t:"s"},
+    {n:173,p:"Conjugate in the present tense: Nosotros / caminar",a:["Nosotros caminamos","caminamos"],k:"caminamos",t:"s"},
+    {n:174,p:"Conjugate in the present tense: Ustedes / beber",a:["Ustedes beben","beben"],k:"beben",t:"s"},
+    {n:175,p:"Conjugate in the present tense: Tú / beber",a:["Tú bebes","bebes"],k:"bebes",t:"s"},
+    {n:176,p:"Conjugate in the present tense: Los estudiantes / vivir",a:["Los estudiantes viven","viven"],k:"viven",t:"s"},
+    {n:177,p:"Conjugate in the present tense: Ustedes / nadar",a:["Ustedes nadan","nadan"],k:"nadan",t:"s"},
+    {n:178,p:"Conjugate in the present tense: Él / dibujar",a:["Él dibuja","dibuja"],k:"dibuja",t:"s"},
+    {n:179,p:"Conjugate in the present tense: Ella / comprender",a:["Ella comprende","comprende"],k:"comprende",t:"s"},
+    {n:180,p:"Conjugate in the present tense: Nosotros / correr",a:["Nosotros corremos","corremos"],k:"corremos",t:"s"},
+    {n:181,p:"Conjugate in the present tense: Nosotros / compartir",a:["Nosotros compartimos","compartimos"],k:"compartimos",t:"s"},
+    {n:182,p:"Conjugate in the present tense: Yo / comer",a:["Yo como","como"],k:"como",t:"s"},
+    {n:183,p:"Conjugate in the present tense: Tú / abrir",a:["Tú abres","abres"],k:"abres",t:"s"},
+    {n:184,p:"Conjugate in the present tense: Ella / compartir",a:["Ella comparte","comparte"],k:"comparte",t:"s"},
+    {n:185,p:"Conjugate in the present tense: Ellos / vender",a:["Ellos venden","venden"],k:"venden",t:"s"},
+    {n:186,p:"Conjugate in the present tense: Ellos / escribir",a:["Ellos escriben","escriben"],k:"escriben",t:"s"},
+    {n:187,p:"Conjugate in the present tense: Ustedes / abrir",a:["Ustedes abren","abren"],k:"abren",t:"s"}
+  ]},
+  {title:"Parte 13: Ir and Tener",ins:"Conjugate each verb for the subject in the present tense.",passage:null,qs:[
+    {n:188,p:"Conjugate in the present tense: Él / ir",a:["Él va","va"],k:"va",t:"s"},
+    {n:189,p:"Conjugate in the present tense: Ella / ir",a:["Ella va","va"],k:"va",t:"s"},
+    {n:190,p:"Conjugate in the present tense: Ellos / ir",a:["Ellos van","van"],k:"van",t:"s"},
+    {n:191,p:"Conjugate in the present tense: Ellas / ir",a:["Ellas van","van"],k:"van",t:"s"},
+    {n:192,p:"Conjugate in the present tense: Usted / ir",a:["Usted va","va"],k:"va",t:"s"},
+    {n:193,p:"Conjugate in the present tense: Vosotros / ir",a:["Vosotros vais","vais"],k:"vais",t:"s"},
+    {n:194,p:"Conjugate in the present tense: Ella / tener",a:["Ella tiene","tiene"],k:"tiene",t:"s"},
+    {n:195,p:"Conjugate in the present tense: Usted / tener",a:["Usted tiene","tiene"],k:"tiene",t:"s"},
+    {n:196,p:"Conjugate in the present tense: Ustedes / tener",a:["Ustedes tienen","tienen"],k:"tienen",t:"s"},
+    {n:197,p:"Conjugate in the present tense: Ellas / tener",a:["Ellas tienen","tienen"],k:"tienen",t:"s"},
+    {n:198,p:"Conjugate in the present tense: Vosotros / tener",a:["Vosotros tenéis","tenéis"],k:"tenéis",t:"s"},
+    {n:199,p:"Conjugate in the present tense: Ana y yo / tener",a:["Ana y yo tenemos","tenemos"],k:"tenemos",t:"s"},
+    {n:200,p:"Conjugate in the present tense: Pedro y Luis / tener",a:["Pedro y Luis tienen","tienen"],k:"tienen",t:"s"}
+  ]},
+  {title:"Parte 14: Tener Expressions",ins:"Write the expression or sentence in Spanish.",passage:null,qs:[
+    {n:201,p:"Cómo se dice en español: to be thirsty",a:["tener sed"],k:"tener sed",t:"s"},
+    {n:202,p:"Cómo se dice en español: to be hot",a:["tener calor"],k:"tener calor",t:"s"},
+    {n:203,p:"Cómo se dice en español: to be right",a:["tener razón"],k:"tener razón",t:"s"},
+    {n:204,p:"Cómo se dice en español: to be afraid",a:["tener miedo"],k:"tener miedo",t:"s"},
+    {n:205,p:"Cómo se dice en español: to be in a hurry",a:["tener prisa"],k:"tener prisa",t:"s"},
+    {n:206,p:"Cómo se dice en español: to have to (do something)",a:["tener que"],k:"tener que",t:"s"},
+    {n:207,p:"Translate to Spanish: She is thirsty.",a:["Ella tiene sed","tiene sed"],k:"Ella tiene sed",t:"s"},
+    {n:208,p:"Translate to Spanish: We are hot.",a:["Nosotros tenemos calor","tenemos calor"],k:"Nosotros tenemos calor",t:"s"},
+    {n:209,p:"Translate to Spanish: I am afraid.",a:["Yo tengo miedo","tengo miedo"],k:"Yo tengo miedo",t:"s"},
+    {n:210,p:"Translate to Spanish: They are in a hurry.",a:["Ellos tienen prisa","tienen prisa"],k:"Ellos tienen prisa",t:"s"},
+    {n:211,p:"Translate to Spanish: Marta is 15 years old.",a:["Marta tiene quince años"],k:"Marta tiene quince años",t:"s"},
+    {n:212,p:"Translate to Spanish: We have to study.",a:["Nosotros tenemos que estudiar","tenemos que estudiar"],k:"Nosotros tenemos que estudiar",t:"s"}
+  ]},
+  {title:"Parte 15: Question Words",ins:"Include accent marks and ¿ ?. REMEMBER ACCENT MARKS!",passage:null,qs:[
+    {n:213,p:"Cómo se dice en español: What?",a:["¿Qué?"],k:"¿Qué?",t:"s"},
+    {n:214,p:"Cómo se dice en español: When?",a:["¿Cuándo?"],k:"¿Cuándo?",t:"s"},
+    {n:215,p:"Cómo se dice en español: Where?",a:["¿Dónde?"],k:"¿Dónde?",t:"s"},
+    {n:216,p:"Cómo se dice en español: How?",a:["¿Cómo?"],k:"¿Cómo?",t:"s"},
+    {n:217,p:"Cómo se dice en español: How much?",a:["¿Cuánto?","¿Cuánto(a)?","¿Cuánta?"],k:"¿Cuánto?",t:"s"},
+    {n:218,p:"Cómo se dice en español: Which?",a:["¿Cuál?"],k:"¿Cuál?",t:"s"},
+    {n:219,p:"Fill in the blank with a question word: ¿___ años tienes?",a:["cuántos"],k:"cuántos",t:"s"},
+    {n:220,p:"Fill in the blank with a question word: ¿___ se llama la profesora?",a:["cómo"],k:"cómo",t:"s"}
+  ]},
+  {title:"Parte 16: Gustar in Sentences",ins:"Translate or complete each sentence. Include accent marks and punctuation.",passage:null,qs:[
+    {n:221,p:"Translate to Spanish: I like to dance.",a:["Me gusta bailar"],k:"Me gusta bailar",t:"s"},
+    {n:222,p:"Translate to Spanish: I like the books.",a:["Me gustan los libros"],k:"Me gustan los libros",t:"s"},
+    {n:223,p:"Translate to Spanish: I like the country.",a:["Me gusta el país"],k:"Me gusta el país",t:"s"},
+    {n:224,p:"Translate to Spanish: I like cats.",a:["Me gustan los gatos"],k:"Me gustan los gatos",t:"s"},
+    {n:225,p:"Translate to Spanish: I like to travel.",a:["Me gusta viajar"],k:"Me gusta viajar",t:"s"},
+    {n:226,p:"Translate to Spanish: I like the river.",a:["Me gusta el río"],k:"Me gusta el río",t:"s"},
+    {n:227,p:"Fill in the blank (gusta or gustan): Me ___ las tiendas.",a:["gustan"],k:"gustan",t:"s"},
+    {n:228,p:"Fill in the blank (gusta or gustan): Me ___ correr.",a:["gusta"],k:"gusta",t:"s"},
+    {n:229,p:"Fill in the blank (gusta or gustan): Me ___ el parque.",a:["gusta"],k:"gusta",t:"s"}
+  ]},
+  {title:"Parte 17: Pronunciation (R Sounds)",ins:"Write one word: flap, trill, or retroflex.",passage:null,qs:[
+    {n:230,p:"Name the r sound in the Spanish word “pero” (flap, trill, or retroflex).",a:["flap","tap"],k:"flap",t:"s"},
+    {n:231,p:"Name the r sound in the Spanish word “carro” (flap, trill, or retroflex).",a:["trill"],k:"trill",t:"s"},
+    {n:232,p:"Name the r sound in the English word “red” (flap, trill, or retroflex).",a:["retroflex"],k:"retroflex",t:"s"},
+    {n:233,p:"Name the r sound in the Spanish word “rosa” (flap, trill, or retroflex).",a:["trill"],k:"trill",t:"s"},
+    {n:234,p:"Name the r sound in the Spanish word “cara” (flap, trill, or retroflex).",a:["flap","tap"],k:"flap",t:"s"},
+    {n:235,p:"Name the r sound in the Spanish word “río” (flap, trill, or retroflex).",a:["trill"],k:"trill",t:"s"}
+  ]},
+  {title:"Parte 18: Simple IPA",ins:"Choose the letter of the correct IPA symbol. There is one question for each symbol.",passage:null,qs:[
+    {n:236,p:"Choose the correct IPA symbol for the word “ella” in Spanish.",a:["a","Glide [ j ]","glide","j"],k:"a. Glide [ j ]",t:"s",o:["Glide [ j ]","Lateral liquid [ l ]","Trill [ r ]","Voiceless alveopalatal fricative [ ʃ ]","Voiced alveopalatal affricate [ dʒ ]"]},
+    {n:237,p:"Choose the correct IPA symbol for the first sound of the Spanish word “luna”.",a:["b","Lateral liquid [ l ]","lateral liquid","lateral","l"],k:"b. Lateral liquid [ l ]",t:"s",o:["Glide [ j ]","Lateral liquid [ l ]","Trill [ r ]","Voiceless alveopalatal fricative [ ʃ ]","Voiced alveopalatal affricate [ dʒ ]"]},
+    {n:238,p:"Choose the correct IPA symbol for the “rr” in the Spanish word “carro”.",a:["c","Trill [ r ]","trill","r"],k:"c. Trill [ r ]",t:"s",o:["Glide [ j ]","Lateral liquid [ l ]","Trill [ r ]","Voiceless alveopalatal fricative [ ʃ ]","Voiced alveopalatal affricate [ dʒ ]"]},
+    {n:239,p:"Some speakers say “yo” almost like the “sh” in English “shoe”. Which symbol represents that in IPA?",a:["d","Voiceless alveopalatal fricative [ ʃ ]","voiceless alveopalatal fricative","fricative","ʃ"],k:"d. Voiceless alveopalatal fricative [ ʃ ]",t:"s",o:["Glide [ j ]","Lateral liquid [ l ]","Trill [ r ]","Voiceless alveopalatal fricative [ ʃ ]","Voiced alveopalatal affricate [ dʒ ]"]},
+    {n:240,p:"Some speakers say “yo” almost like the “j” and the “dge” in English “judge”. Which symbol represents that in IPA?",a:["e","Voiced alveopalatal affricate [ dʒ ]","voiced alveopalatal affricate","affricate","dʒ"],k:"e. Voiced alveopalatal affricate [ dʒ ]",t:"s",o:["Glide [ j ]","Lateral liquid [ l ]","Trill [ r ]","Voiceless alveopalatal fricative [ ʃ ]","Voiced alveopalatal affricate [ dʒ ]"]}
+  ]},
+  {title:"Parte 19: Partido de tenis",ins:"Write one Spanish pronoun.",passage:null,qs:[
+    {n:241,p:"Write the pronoun the other player would use for that same person: tú",a:["yo"],k:"yo",t:"s"},
+    {n:242,p:"Write the pronoun the other player would use for that same person: ella",a:["ella"],k:"ella",t:"s"},
+    {n:243,p:"Write the pronoun the other player would use for that same person: usted",a:["yo"],k:"yo",t:"s"},
+    {n:244,p:"Write the pronoun the other player would use for that same person: ustedes",a:["nosotros"],k:"nosotros",t:"s"},
+    {n:245,p:"Write the pronoun the other player would use for that same person: él",a:["él"],k:"él",t:"s"},
+    {n:246,p:"Write the pronoun the other player would use for that same person: yo",a:["tú"],k:"tú",t:"s"},
+    {n:247,p:"Write the pronoun the other player would use for that same person: nosotros",a:["ustedes","vosotros"],k:"ustedes",t:"s"},
+    {n:248,p:"Write the pronoun the other player would use for that same person: ellos",a:["ellos"],k:"ellos",t:"s"},
+    {n:249,p:"Write the pronoun the other player would use for that same person: vosotros",a:["nosotros"],k:"nosotros",t:"s"}
+  ]},
+  {title:"Parte 20: Reading — Un diálogo",ins:"Read the dialogue, then answer each question with a short answer.",passage:["ANA: Hola, Luis. ¿Cómo estás?","LUIS: Estoy cansado. Tengo un examen de historia hoy.","ANA: ¡Yo también! Mi examen es a las dos de la tarde. ¿Y tu examen?","LUIS: Es a las diez de la mañana. Después voy a la biblioteca.","ANA: Yo voy al gimnasio con mi hermana. ¡Buena suerte!","LUIS: Gracias. ¡Hasta luego!"],qs:[
+    {n:250,p:"¿Cómo está Luis?",a:["cansado","está cansado","Luis está cansado"],k:"cansado",t:"s"},
+    {n:251,p:"¿Qué clase es el examen?",a:["historia","de historia","el examen de historia","es de historia","la clase de historia"],k:"historia",t:"s"},
+    {n:252,p:"¿A qué hora es el examen de Ana?",a:["a las dos de la tarde","a las dos","las dos","dos","a las 2","2:00"],k:"a las dos de la tarde",t:"s"},
+    {n:253,p:"¿Adónde va Luis después?",a:["a la biblioteca","la biblioteca","va a la biblioteca","Luis va a la biblioteca"],k:"a la biblioteca",t:"s"},
+    {n:254,p:"¿Con quién va Ana al gimnasio?",a:["con su hermana","con la hermana de Ana","su hermana","con mi hermana","con hermana","con ella"],k:"con su hermana",t:"s"},
+    {n:255,p:"Write in English what “Buena suerte” means.",a:["good luck"],k:"good luck",t:"e"},
+    {n:256,p:"¿Quién tiene el examen primero (first)?",a:["Luis"],k:"Luis",t:"s"},
+    {n:257,p:"Write the verb in the dialogue that means “I have”.",a:["tengo"],k:"tengo",t:"s"}
+  ]}
+],
+es:[
+  {title:"Parte 1: Greetings and Polite Expressions",ins:"Write the English meaning of each expression.",passage:null,qs:[
+    {n:1,p:"Write in English: Buenos días",a:["Good morning."],k:"Good morning.",t:"e"},
+    {n:2,p:"Write in English: Buenas tardes",a:["Good afternoon."],k:"Good afternoon.",t:"e"},
+    {n:3,p:"Write in English: Buenas noches",a:["Good night."],k:"Good night.",t:"e"},
+    {n:4,p:"Write in English: Hasta luego",a:["See you later."],k:"See you later.",t:"e"},
+    {n:5,p:"Write in English: Por favor",a:["Please."],k:"Please.",t:"e"},
+    {n:6,p:"Write in English: Gracias",a:["Thank you."],k:"Thank you.",t:"e"},
+    {n:7,p:"Write in English: De nada",a:["You’re welcome.","you are welcome.","you're welcome.","you’re welcome"],k:"You’re welcome.",t:"e"},
+    {n:8,p:"Write in English: ¿Cómo se llama usted?",a:["What is your name?","What's your name?"],k:"What is your name?",t:"e"},
+    {n:9,p:"Write in English: ¿Cómo te llamas?",a:["What is your name?","What's your name?"],k:"What is your name?",t:"e"},
+    {n:10,p:"Write in English: ¿Cómo está usted?",a:["How are you?"],k:"How are you?",t:"e"},
+    {n:11,p:"Write in English: ¿Cómo estás?",a:["How are you?"],k:"How are you?",t:"e"},
+    {n:12,p:"Write in English: Me llamo Ana",a:["My name is Ana.","I am called Ana.","I'm called Ana.","I call myself Ana."],k:"My name is Ana.",t:"e"},
+    {n:13,p:"Write in English: Mi nombre es Ana",a:["My name is Ana."],k:"My name is Ana.",t:"e"},
+    {n:14,p:"Write in English: Estoy bien, gracias",a:["I am fine, thanks.","I'm fine, thanks.","I am fine, thank you.","I'm fine, thank you."],k:"I am fine, thanks.",t:"e"},
+    {n:15,p:"Write in English: ¿Y tú?",a:["And you?"],k:"And you?",t:"e"},
+    {n:16,p:"Write in English: ¿Y usted?",a:["And you?"],k:"And you?",t:"e"},
+    {n:17,p:"Write in English: ¡Yo también!",a:["Me too!","Me too","I do too!","I am too!"],k:"Me too!",t:"e"}
+  ]},
+  {title:"Parte 2: Vocabulary — Days, Months, and Time Words",ins:"Write the English meaning of each word.",passage:null,qs:[
+    {n:17,p:"Write in English: el domingo",a:["Sunday"],k:"Sunday",t:"e"},
+    {n:18,p:"Write in English: el jueves",a:["Thursday"],k:"Thursday",t:"e"},
+    {n:19,p:"Write in English: el viernes",a:["Friday"],k:"Friday",t:"e"},
+    {n:20,p:"Write in English: enero",a:["January"],k:"January",t:"e"},
+    {n:21,p:"Write in English: febrero",a:["February"],k:"February",t:"e"},
+    {n:22,p:"Write in English: marzo",a:["March"],k:"March",t:"e"},
+    {n:23,p:"Write in English: abril",a:["April"],k:"April",t:"e"},
+    {n:24,p:"Write in English: mayo",a:["May"],k:"May",t:"e"},
+    {n:25,p:"Write in English: septiembre",a:["September"],k:"September",t:"e"},
+    {n:26,p:"Write in English: noviembre",a:["November"],k:"November",t:"e"},
+    {n:27,p:"Write in English: diciembre",a:["December"],k:"December",t:"e"},
+    {n:28,p:"Write in English: el mes",a:["month"],k:"month",t:"e"},
+    {n:29,p:"Write in English: mañana",a:["tomorrow","morning"],k:"tomorrow",t:"e"},
+    {n:30,p:"Write in English: el año",a:["year"],k:"year",t:"e"}
+  ]},
+  {title:"Parte 3: Vocabulary — School and Classroom",ins:"Write the English meaning of each word. Answer the cognate questions as written.",passage:null,qs:[
+    {n:31,p:"Write in English: el bolígrafo",a:["pen","ballpoint pen"],k:"pen",t:"e"},
+    {n:32,p:"Write in English: el reloj",a:["clock","watch"],k:"clock",t:"e"},
+    {n:33,p:"Write in English: la tarea",a:["homework","assignment"],k:"homework",t:"e"},
+    {n:34,p:"Write in English: el examen",a:["test","exam"],k:"test",t:"e"},
+    {n:35,p:"Write in English: la clase",a:["class","classroom"],k:"class",t:"e"},
+    {n:36,p:"Write in English: la palabra",a:["word"],k:"word",t:"e"},
+    {n:37,p:"Write in English: la página",a:["page"],k:"page",t:"e"},
+    {n:38,p:"Write in English: la pregunta",a:["question"],k:"question",t:"e"},
+    {n:39,p:"Write in English: la computadora",a:["computer"],k:"computer",t:"e"},
+    {n:40,p:"Write in English: el mapa",a:["map"],k:"map",t:"e"},
+    {n:41,p:"Write in English: la calculadora",a:["calculator"],k:"calculator",t:"e"},
+    {n:42,p:"Write in English: el diccionario",a:["dictionary"],k:"dictionary",t:"e"},
+    {n:43,p:"Write in English: el proyecto",a:["project"],k:"project",t:"e"},
+    {n:44,p:"Write in English: el estudiante",a:["student"],k:"student",t:"e"},
+    {n:45,p:"Two words that sound alike and mean the same thing in two different languages are called ______. (answer in English)",a:["cognates","cognate"],k:"cognates",t:"e"},
+    {n:46,p:"Dos palabras que suenan parecido y significan lo mismo en dos idiomas diferentes se llaman ______. (cómo se dice en español)",a:["cognados","cognado"],k:"cognados",t:"s"}
+  ]},
+  {title:"Parte 4: Vocabulary — People and Family",ins:"Write the English meaning of each word.",passage:null,qs:[
+    {n:47,p:"Write in English: la hermana",a:["sister"],k:"sister",t:"e"},
+    {n:48,p:"Write in English: el hijo",a:["son"],k:"son",t:"e"},
+    {n:49,p:"Write in English: la hija",a:["daughter"],k:"daughter",t:"e"},
+    {n:50,p:"Write in English: el chico",a:["boy"],k:"boy",t:"e"},
+    {n:51,p:"Write in English: la niña",a:["girl"],k:"girl",t:"e"}
+  ]},
+  {title:"Parte 5: Vocabulary — Feelings and Colors",ins:"Write the English meaning of each word.",passage:null,qs:[
+    {n:52,p:"Write in English: cansado(a)",a:["tired"],k:"tired",t:"e"},
+    {n:53,p:"Write in English: tranquilo(a)",a:["calm"],k:"calm",t:"e"},
+    {n:54,p:"Write in English: emocionado(a)",a:["excited"],k:"excited",t:"e"},
+    {n:55,p:"Write in English: enfermo(a)",a:["sick"],k:"sick",t:"e"},
+    {n:56,p:"Write in English: bien",a:["well","fine","good"],k:"well",t:"e"},
+    {n:57,p:"Write in English: mal",a:["bad","badly","ill"],k:"bad",t:"e"},
+    {n:58,p:"Write in English: rojo(a)",a:["red"],k:"red",t:"e"},
+    {n:59,p:"Write in English: azul",a:["blue"],k:"blue",t:"e"},
+    {n:60,p:"Write in English: verde",a:["green"],k:"green",t:"e"},
+    {n:61,p:"Write in English: amarillo(a)",a:["yellow"],k:"yellow",t:"e"},
+    {n:62,p:"Write in English: negro(a)",a:["black"],k:"black",t:"e"},
+    {n:63,p:"Write in English: blanco(a)",a:["white"],k:"white",t:"e"},
+    {n:64,p:"Write in English: gris",a:["gray","grey"],k:"gray",t:"e"},
+    {n:65,p:"Write in English: anaranjado(a)",a:["orange"],k:"orange",t:"e"},
+    {n:66,p:"Write in English: morado(a)",a:["purple"],k:"purple",t:"e"},
+    {n:67,p:"Write in English: rosa",a:["pink"],k:"pink",t:"e"},
+    {n:68,p:"Write in English: café",a:["brown"],k:"brown",t:"e"}
+  ]},
+  {title:"Parte 6: Vocabulary — Places",ins:"Write the English meaning of each word.",passage:null,qs:[
+    {n:69,p:"Write in English: el museo",a:["museum"],k:"museum",t:"e"},
+    {n:70,p:"Write in English: la casa",a:["house","home"],k:"house",t:"e"},
+    {n:71,p:"Write in English: la biblioteca",a:["library"],k:"library",t:"e"},
+    {n:72,p:"Write in English: la librería",a:["bookstore","book store"],k:"bookstore",t:"e"},
+    {n:73,p:"Write in English: la escuela",a:["school"],k:"school",t:"e"},
+    {n:74,p:"Write in English: la playa",a:["beach"],k:"beach",t:"e"}
+  ]},
+  {title:"Parte 7: Vocabulary — Verbs",ins:"Write the English meaning of each verb.",passage:null,qs:[
+    {n:75,p:"Write in English: bailar",a:["to dance"],k:"to dance",t:"e"},
+    {n:76,p:"Write in English: escuchar",a:["to listen"],k:"to listen",t:"e"},
+    {n:77,p:"Write in English: caminar",a:["to walk"],k:"to walk",t:"e"},
+    {n:78,p:"Write in English: correr",a:["to run"],k:"to run",t:"e"},
+    {n:79,p:"Write in English: comer",a:["to eat"],k:"to eat",t:"e"},
+    {n:80,p:"Write in English: escribir",a:["to write"],k:"to write",t:"e"},
+    {n:81,p:"Write in English: comprender",a:["to understand"],k:"to understand",t:"e"},
+    {n:82,p:"Write in English: necesitar",a:["to need"],k:"to need",t:"e"},
+    {n:83,p:"Write in English: limpiar",a:["to clean"],k:"to clean",t:"e"},
+    {n:84,p:"Write in English: mirar",a:["to watch","to look","to look at","to see"],k:"to watch",t:"e"},
+    {n:85,p:"Write in English: descansar",a:["to rest"],k:"to rest",t:"e"},
+    {n:86,p:"Write in English: contestar",a:["to answer","to reply"],k:"to answer",t:"e"},
+    {n:87,p:"Write in English: visitar",a:["to visit"],k:"to visit",t:"e"},
+    {n:88,p:"Write in English: hablar",a:["to speak"],k:"to speak",t:"e"},
+    {n:89,p:"Write in English: cantar",a:["to sing"],k:"to sing",t:"e"},
+    {n:90,p:"Write in English: estudiar",a:["to study"],k:"to study",t:"e"},
+    {n:91,p:"Write in English: comprar",a:["to buy"],k:"to buy",t:"e"},
+    {n:92,p:"Write in English: ayudar",a:["to help"],k:"to help",t:"e"},
+    {n:93,p:"Write in English: cocinar",a:["to cook"],k:"to cook",t:"e"},
+    {n:94,p:"Write in English: llamar",a:["to call"],k:"to call",t:"e"},
+    {n:95,p:"Write in English: preparar",a:["to prepare"],k:"to prepare",t:"e"},
+    {n:96,p:"Write in English: trabajar",a:["to work"],k:"to work",t:"e"},
+    {n:97,p:"Write in English: viajar",a:["to travel"],k:"to travel",t:"e"},
+    {n:98,p:"Write in English: leer",a:["to read"],k:"to read",t:"e"},
+    {n:99,p:"Write in English: vivir",a:["to live"],k:"to live",t:"e"},
+    {n:100,p:"Write in English: aprender",a:["to learn"],k:"to learn",t:"e"},
+    {n:101,p:"Write in English: beber",a:["to drink"],k:"to drink",t:"e"},
+    {n:102,p:"Write in English: nadar",a:["to swim"],k:"to swim",t:"e"}
+  ]},
+  {title:"Parte 8: Numbers",ins:"Write each number as digits.",passage:null,qs:[
+    {n:103,p:"Write the number as digits: diecisiete",a:["17"],k:"17",t:"s"},
+    {n:104,p:"Write the number as digits: veintiocho",a:["28"],k:"28",t:"s"},
+    {n:105,p:"Write the number as digits: cuarenta y tres",a:["43"],k:"43",t:"s"},
+    {n:106,p:"Write the number as digits: cincuenta y seis",a:["56"],k:"56",t:"s"},
+    {n:107,p:"Write the number as digits: setenta y dos",a:["72"],k:"72",t:"s"},
+    {n:108,p:"Write the number as digits: ochenta y cinco",a:["85"],k:"85",t:"s"},
+    {n:109,p:"Write the number as digits: noventa y uno",a:["91"],k:"91",t:"s"},
+    {n:110,p:"Write the number as digits: cien",a:["100"],k:"100",t:"s"},
+    {n:111,p:"Write the number as digits: doscientos quince",a:["215"],k:"215",t:"s"},
+    {n:112,p:"Write the number as digits: trescientos cuarenta",a:["340"],k:"340",t:"s"},
+    {n:113,p:"Write the number as digits: quinientos ochenta y seis",a:["586"],k:"586",t:"s"},
+    {n:114,p:"Write the number as digits: seiscientos setenta y ocho",a:["678"],k:"678",t:"s"},
+    {n:115,p:"Write the number as digits: novecientos cuatro",a:["904"],k:"904",t:"s"},
+    {n:116,p:"Write the number as digits: ciento veintinueve",a:["129"],k:"129",t:"s"},
+    {n:117,p:"Write the number as digits: veintiséis",a:["26"],k:"26",t:"s"},
+    {n:118,p:"Write the number as digits: setenta y nueve",a:["79"],k:"79",t:"s"},
+    {n:119,p:"Write the number as digits: ciento treinta y ocho",a:["138"],k:"138",t:"s"},
+    {n:120,p:"Write the number as digits: setecientos sesenta y cinco",a:["765"],k:"765",t:"s"}
+  ]},
+  {title:"Parte 9: Telling Time",ins:"Write each time in digits, for example: Son las cinco y media = 5:30.",passage:null,qs:[
+    {n:121,p:"Write the time in digits: Son las tres y cuarto.",a:["3:15"],k:"3:15",t:"s"},
+    {n:122,p:"Write the time in digits: Son las cuatro y media.",a:["4:30"],k:"4:30",t:"s"},
+    {n:123,p:"Write the time in digits: Son las siete menos cuarto.",a:["6:45"],k:"6:45",t:"s"},
+    {n:124,p:"Write the time in digits: Es la una y veinte.",a:["1:20"],k:"1:20",t:"s"},
+    {n:125,p:"Write the time in digits: Es la una de la noche.",a:["1:00 a.m.","1:00 am","1 am","1:00"],k:"1:00 a.m.",t:"s"},
+    {n:126,p:"Write the time in digits: Es la una de la tarde.",a:["1:00 p.m.","1:00 pm","1 pm","1:00"],k:"1:00 p.m.",t:"s"}
+  ]},
+  {title:"Parte 10: Subject Pronouns",ins:"Write the one Spanish subject pronoun that fits.",passage:null,qs:[
+    {n:127,p:"Write the subject pronoun that replaces: Ana y yo",a:["nosotros"],k:"nosotros",t:"s"},
+    {n:128,p:"Write the subject pronoun that replaces: Pedro",a:["él"],k:"él",t:"s"},
+    {n:129,p:"Write the subject pronoun that replaces: Carmen",a:["ella"],k:"ella",t:"s"},
+    {n:130,p:"Write the subject pronoun that replaces: Luis y Marta",a:["ellos"],k:"ellos",t:"s"},
+    {n:131,p:"Write the subject pronoun that replaces: Rosa y Carmen",a:["ellas"],k:"ellas",t:"s"},
+    {n:132,p:"Write the subject pronoun that replaces: el profesor",a:["él"],k:"él",t:"s"},
+    {n:133,p:"Write the subject pronoun that replaces: las estudiantes",a:["ellas"],k:"ellas",t:"s"},
+    {n:134,p:"Write the subject pronoun that replaces: tú y yo",a:["nosotros"],k:"nosotros",t:"s"},
+    {n:135,p:"Write the subject pronoun that replaces: mi mamá y mi papá",a:["ellos"],k:"ellos",t:"s"},
+    {n:136,p:"Write the subject pronoun that replaces: el perro",a:["él"],k:"él",t:"s"},
+    {n:137,p:"Write the correct pronoun: used with a friend or classmate (singular, informal).",a:["tú"],k:"tú",t:"s"},
+    {n:138,p:"Write the correct pronoun: used to show respect to an adult (singular).",a:["usted"],k:"usted",t:"s"},
+    {n:139,p:"Write the correct pronoun: used to talk to a group of people in Latin America (informal).",a:["ustedes"],k:"ustedes",t:"s"},
+    {n:140,p:"Write the correct pronoun: used to talk to a group of people in Latin America (formal).",a:["ustedes"],k:"ustedes",t:"s"},
+    {n:141,p:"Write the correct pronoun: used to talk to a group of people in Spain (informal).",a:["vosotros"],k:"vosotros",t:"s"},
+    {n:142,p:"Write the correct pronoun: used to talk to a group of people in Spain (formal).",a:["ustedes"],k:"ustedes",t:"s"},
+    {n:143,p:"Write the subject pronoun that replaces: Pedro y tú (Latin America)",a:["ustedes"],k:"ustedes",t:"s"}
+  ]},
+  {title:"Parte 11: Ser and Estar",ins:"Write the conjugated form.",passage:null,qs:[
+    {n:144,p:"Conjugate in the present tense: Yo / ser",a:["Yo soy","soy"],k:"soy",t:"s"},
+    {n:145,p:"Conjugate in the present tense: Tú / ser",a:["Tú eres","eres"],k:"eres",t:"s"},
+    {n:146,p:"Conjugate in the present tense: Él / ser",a:["Él es","es"],k:"es",t:"s"},
+    {n:147,p:"Conjugate in the present tense: Nosotros / ser",a:["Nosotros somos","somos"],k:"somos",t:"s"},
+    {n:148,p:"Conjugate in the present tense: Ellas / ser",a:["Ellas son","son"],k:"son",t:"s"},
+    {n:149,p:"Conjugate in the present tense: Pedro y Luis / ser",a:["Pedro y Luis son","son"],k:"son",t:"s"},
+    {n:150,p:"Conjugate in the present tense: Yo / estar",a:["Yo estoy","estoy"],k:"estoy",t:"s"},
+    {n:151,p:"Conjugate in the present tense: Tú / estar",a:["Tú estás","estás"],k:"estás",t:"s"},
+    {n:152,p:"Conjugate in the present tense: Él / estar",a:["Él está","está"],k:"está",t:"s"},
+    {n:153,p:"Conjugate in the present tense: Usted / estar",a:["Usted está","está"],k:"está",t:"s"},
+    {n:154,p:"Conjugate in the present tense: Ellos / estar",a:["Ellos están","están"],k:"están",t:"s"},
+    {n:155,p:"Conjugate in the present tense: Ustedes / estar",a:["Ustedes están","están"],k:"están",t:"s"}
+  ]},
+  {title:"Parte 12: Regular -ar, -er, and -ir Verbs",ins:"Conjugate each verb for the subject in the present tense.",passage:null,qs:[
+    {n:156,p:"Conjugate in the present tense: Yo / vivir",a:["Yo vivo","vivo"],k:"vivo",t:"s"},
+    {n:157,p:"Conjugate in the present tense: Yo / aprender",a:["Yo aprendo","aprendo"],k:"aprendo",t:"s"},
+    {n:158,p:"Conjugate in the present tense: Tú y yo / comer",a:["Tú y yo comemos","comemos"],k:"comemos",t:"s"},
+    {n:159,p:"Conjugate in the present tense: Marta y yo / bailar",a:["Marta y yo bailamos","bailamos"],k:"bailamos",t:"s"},
+    {n:160,p:"Conjugate in the present tense: Ellos / cocinar",a:["Ellos cocinan","cocinan"],k:"cocinan",t:"s"},
+    {n:161,p:"Conjugate in the present tense: Ella / enseñar",a:["Ella enseña","enseña"],k:"enseña",t:"s"},
+    {n:162,p:"Conjugate in the present tense: Yo / escribir",a:["Yo escribo","escribo"],k:"escribo",t:"s"},
+    {n:163,p:"Conjugate in the present tense: Tú / ayudar",a:["Tú ayudas","ayudas"],k:"ayudas",t:"s"},
+    {n:164,p:"Conjugate in the present tense: Usted / correr",a:["Usted corre","corre"],k:"corre",t:"s"},
+    {n:165,p:"Conjugate in the present tense: Yo / cantar",a:["Yo canto","canto"],k:"canto",t:"s"},
+    {n:166,p:"Conjugate in the present tense: Nosotros / usar",a:["Nosotros usamos","usamos"],k:"usamos",t:"s"},
+    {n:167,p:"Conjugate in the present tense: Yo / descansar",a:["Yo descanso","descanso"],k:"descanso",t:"s"},
+    {n:168,p:"Conjugate in the present tense: Usted / limpiar",a:["Usted limpia","limpia"],k:"limpia",t:"s"},
+    {n:169,p:"Conjugate in the present tense: Tú / bailar",a:["Tú bailas","bailas"],k:"bailas",t:"s"},
+    {n:170,p:"Conjugate in the present tense: Ella / escuchar",a:["Ella escucha","escucha"],k:"escucha",t:"s"},
+    {n:171,p:"Conjugate in the present tense: Ellas / mirar",a:["Ellas miran","miran"],k:"miran",t:"s"},
+    {n:172,p:"Conjugate in the present tense: Ella / vivir",a:["Ella vive","vive"],k:"vive",t:"s"},
+    {n:173,p:"Conjugate in the present tense: Nosotros / caminar",a:["Nosotros caminamos","caminamos"],k:"caminamos",t:"s"},
+    {n:174,p:"Conjugate in the present tense: Ustedes / beber",a:["Ustedes beben","beben"],k:"beben",t:"s"},
+    {n:175,p:"Conjugate in the present tense: Tú / beber",a:["Tú bebes","bebes"],k:"bebes",t:"s"},
+    {n:176,p:"Conjugate in the present tense: Los estudiantes / vivir",a:["Los estudiantes viven","viven"],k:"viven",t:"s"},
+    {n:177,p:"Conjugate in the present tense: Ustedes / nadar",a:["Ustedes nadan","nadan"],k:"nadan",t:"s"},
+    {n:178,p:"Conjugate in the present tense: Él / dibujar",a:["Él dibuja","dibuja"],k:"dibuja",t:"s"},
+    {n:179,p:"Conjugate in the present tense: Ella / comprender",a:["Ella comprende","comprende"],k:"comprende",t:"s"},
+    {n:180,p:"Conjugate in the present tense: Nosotros / correr",a:["Nosotros corremos","corremos"],k:"corremos",t:"s"},
+    {n:181,p:"Conjugate in the present tense: Nosotros / compartir",a:["Nosotros compartimos","compartimos"],k:"compartimos",t:"s"},
+    {n:182,p:"Conjugate in the present tense: Yo / comer",a:["Yo como","como"],k:"como",t:"s"},
+    {n:183,p:"Conjugate in the present tense: Tú / abrir",a:["Tú abres","abres"],k:"abres",t:"s"},
+    {n:184,p:"Conjugate in the present tense: Ella / compartir",a:["Ella comparte","comparte"],k:"comparte",t:"s"},
+    {n:185,p:"Conjugate in the present tense: Ellos / vender",a:["Ellos venden","venden"],k:"venden",t:"s"},
+    {n:186,p:"Conjugate in the present tense: Ellos / escribir",a:["Ellos escriben","escriben"],k:"escriben",t:"s"},
+    {n:187,p:"Conjugate in the present tense: Ustedes / abrir",a:["Ustedes abren","abren"],k:"abren",t:"s"}
+  ]},
+  {title:"Parte 13: Ir and Tener",ins:"Conjugate each verb for the subject in the present tense.",passage:null,qs:[
+    {n:188,p:"Conjugate in the present tense: Él / ir",a:["Él va","va"],k:"va",t:"s"},
+    {n:189,p:"Conjugate in the present tense: Ella / ir",a:["Ella va","va"],k:"va",t:"s"},
+    {n:190,p:"Conjugate in the present tense: Ellos / ir",a:["Ellos van","van"],k:"van",t:"s"},
+    {n:191,p:"Conjugate in the present tense: Ellas / ir",a:["Ellas van","van"],k:"van",t:"s"},
+    {n:192,p:"Conjugate in the present tense: Usted / ir",a:["Usted va","va"],k:"va",t:"s"},
+    {n:193,p:"Conjugate in the present tense: Vosotros / ir",a:["Vosotros vais","vais"],k:"vais",t:"s"},
+    {n:194,p:"Conjugate in the present tense: Ella / tener",a:["Ella tiene","tiene"],k:"tiene",t:"s"},
+    {n:195,p:"Conjugate in the present tense: Usted / tener",a:["Usted tiene","tiene"],k:"tiene",t:"s"},
+    {n:196,p:"Conjugate in the present tense: Ustedes / tener",a:["Ustedes tienen","tienen"],k:"tienen",t:"s"},
+    {n:197,p:"Conjugate in the present tense: Ellas / tener",a:["Ellas tienen","tienen"],k:"tienen",t:"s"},
+    {n:198,p:"Conjugate in the present tense: Vosotros / tener",a:["Vosotros tenéis","tenéis"],k:"tenéis",t:"s"},
+    {n:199,p:"Conjugate in the present tense: Ana y yo / tener",a:["Ana y yo tenemos","tenemos"],k:"tenemos",t:"s"},
+    {n:200,p:"Conjugate in the present tense: Pedro y Luis / tener",a:["Pedro y Luis tienen","tienen"],k:"tienen",t:"s"}
+  ]},
+  {title:"Parte 14: Tener Expressions",ins:"Write the English meaning of each expression or sentence.",passage:null,qs:[
+    {n:201,p:"Write in English: tener sed",a:["to be thirsty"],k:"to be thirsty",t:"e"},
+    {n:202,p:"Write in English: tener calor",a:["to be hot","to be warm"],k:"to be hot",t:"e"},
+    {n:203,p:"Write in English: tener razón",a:["to be right"],k:"to be right",t:"e"},
+    {n:204,p:"Write in English: tener miedo",a:["to be afraid","to be scared"],k:"to be afraid",t:"e"},
+    {n:205,p:"Write in English: tener prisa",a:["to be in a hurry"],k:"to be in a hurry",t:"e"},
+    {n:206,p:"Write in English: tener que",a:["to have to"],k:"to have to",t:"e"},
+    {n:207,p:"Translate to English: Ella tiene sed.",a:["She is thirsty.","She's thirsty."],k:"She is thirsty.",t:"e"},
+    {n:208,p:"Translate to English: Nosotros tenemos calor.",a:["We are hot.","We're hot.","We are warm.","We're warm."],k:"We are hot.",t:"e"},
+    {n:209,p:"Translate to English: Yo tengo miedo.",a:["I am afraid.","I'm afraid.","I am scared.","I'm scared."],k:"I am afraid.",t:"e"},
+    {n:210,p:"Translate to English: Ellos tienen prisa.",a:["They are in a hurry.","They're in a hurry."],k:"They are in a hurry.",t:"e"},
+    {n:211,p:"Translate to English: Marta tiene quince años.",a:["Marta is 15 years old.","Marta is fifteen years old."],k:"Marta is 15 years old.",t:"e"},
+    {n:212,p:"Translate to English: Nosotros tenemos que estudiar.",a:["We have to study.","We must study.","We need to study."],k:"We have to study.",t:"e"}
+  ]},
+  {title:"Parte 15: Question Words",ins:"Write the English meaning of each question word. For the fill-in-the-blank items, include accent marks and ¿ ?. REMEMBER ACCENT MARKS!",passage:null,qs:[
+    {n:213,p:"Write in English: ¿Qué?",a:["What?"],k:"What?",t:"e"},
+    {n:214,p:"Write in English: ¿Cuándo?",a:["When?"],k:"When?",t:"e"},
+    {n:215,p:"Write in English: ¿Dónde?",a:["Where?"],k:"Where?",t:"e"},
+    {n:216,p:"Write in English: ¿Cómo?",a:["How?"],k:"How?",t:"e"},
+    {n:217,p:"Write in English: ¿Cuánto?",a:["How much?","how much?","how many?"],k:"How much?",t:"e"},
+    {n:218,p:"Write in English: ¿Cuál?",a:["Which?","which?","what?"],k:"Which?",t:"e"},
+    {n:219,p:"Fill in the blank with a question word: ¿___ años tienes?",a:["cuántos"],k:"cuántos",t:"s"},
+    {n:220,p:"Fill in the blank with a question word: ¿___ se llama la profesora?",a:["cómo"],k:"cómo",t:"s"}
+  ]},
+  {title:"Parte 16: Gustar in Sentences",ins:"Translate each sentence into English or complete it.",passage:null,qs:[
+    {n:221,p:"Translate to English: Me gusta bailar.",a:["I like to dance.","I like dancing."],k:"I like to dance.",t:"e"},
+    {n:222,p:"Translate to English: Me gustan los libros.",a:["I like the books.","I like books."],k:"I like the books.",t:"e"},
+    {n:223,p:"Translate to English: Me gusta el país.",a:["I like the country.","I like the countries."],k:"I like the country.",t:"e"},
+    {n:224,p:"Translate to English: Me gustan los gatos.",a:["I like cats.","I like the cats."],k:"I like cats.",t:"e"},
+    {n:225,p:"Translate to English: Me gusta viajar.",a:["I like to travel.","I like traveling.","I like travelling."],k:"I like to travel.",t:"e"},
+    {n:226,p:"Translate to English: Me gusta el río.",a:["I like the river."],k:"I like the river.",t:"e"},
+    {n:227,p:"Fill in the blank (gusta or gustan): Me ___ las tiendas.",a:["gustan"],k:"gustan",t:"s"},
+    {n:228,p:"Fill in the blank (gusta or gustan): Me ___ correr.",a:["gusta"],k:"gusta",t:"s"},
+    {n:229,p:"Fill in the blank (gusta or gustan): Me ___ el parque.",a:["gusta"],k:"gusta",t:"s"}
+  ]},
+  {title:"Parte 17: Pronunciation (R Sounds)",ins:"Write one word: flap, trill, or retroflex.",passage:null,qs:[
+    {n:230,p:"Name the r sound in the Spanish word “pero” (flap, trill, or retroflex).",a:["flap","tap"],k:"flap",t:"s"},
+    {n:231,p:"Name the r sound in the Spanish word “carro” (flap, trill, or retroflex).",a:["trill"],k:"trill",t:"s"},
+    {n:232,p:"Name the r sound in the English word “red” (flap, trill, or retroflex).",a:["retroflex"],k:"retroflex",t:"s"},
+    {n:233,p:"Name the r sound in the Spanish word “rosa” (flap, trill, or retroflex).",a:["trill"],k:"trill",t:"s"},
+    {n:234,p:"Name the r sound in the Spanish word “cara” (flap, trill, or retroflex).",a:["flap","tap"],k:"flap",t:"s"},
+    {n:235,p:"Name the r sound in the Spanish word “río” (flap, trill, or retroflex).",a:["trill"],k:"trill",t:"s"}
+  ]},
+  {title:"Parte 18: Simple IPA",ins:"Choose the letter of the correct IPA symbol. There is one question for each symbol.",passage:null,qs:[
+    {n:236,p:"Choose the correct IPA symbol for the word “ella” in Spanish.",a:["a","Glide [ j ]","glide","j"],k:"a. Glide [ j ]",t:"s",o:["Glide [ j ]","Lateral liquid [ l ]","Trill [ r ]","Voiceless alveopalatal fricative [ ʃ ]","Voiced alveopalatal affricate [ dʒ ]"]},
+    {n:237,p:"Choose the correct IPA symbol for the first sound of the Spanish word “luna”.",a:["b","Lateral liquid [ l ]","lateral liquid","lateral","l"],k:"b. Lateral liquid [ l ]",t:"s",o:["Glide [ j ]","Lateral liquid [ l ]","Trill [ r ]","Voiceless alveopalatal fricative [ ʃ ]","Voiced alveopalatal affricate [ dʒ ]"]},
+    {n:238,p:"Choose the correct IPA symbol for the “rr” in the Spanish word “carro”.",a:["c","Trill [ r ]","trill","r"],k:"c. Trill [ r ]",t:"s",o:["Glide [ j ]","Lateral liquid [ l ]","Trill [ r ]","Voiceless alveopalatal fricative [ ʃ ]","Voiced alveopalatal affricate [ dʒ ]"]},
+    {n:239,p:"Some speakers say “yo” almost like the “sh” in English “shoe”. Which symbol represents that in IPA?",a:["d","Voiceless alveopalatal fricative [ ʃ ]","voiceless alveopalatal fricative","fricative","ʃ"],k:"d. Voiceless alveopalatal fricative [ ʃ ]",t:"s",o:["Glide [ j ]","Lateral liquid [ l ]","Trill [ r ]","Voiceless alveopalatal fricative [ ʃ ]","Voiced alveopalatal affricate [ dʒ ]"]},
+    {n:240,p:"Some speakers say “yo” almost like the “j” and the “dge” in English “judge”. Which symbol represents that in IPA?",a:["e","Voiced alveopalatal affricate [ dʒ ]","voiced alveopalatal affricate","affricate","dʒ"],k:"e. Voiced alveopalatal affricate [ dʒ ]",t:"s",o:["Glide [ j ]","Lateral liquid [ l ]","Trill [ r ]","Voiceless alveopalatal fricative [ ʃ ]","Voiced alveopalatal affricate [ dʒ ]"]}
+  ]},
+  {title:"Parte 19: Partido de tenis",ins:"Write one Spanish pronoun.",passage:null,qs:[
+    {n:241,p:"Write the pronoun the other player would use for that same person: tú",a:["yo"],k:"yo",t:"s"},
+    {n:242,p:"Write the pronoun the other player would use for that same person: ella",a:["ella"],k:"ella",t:"s"},
+    {n:243,p:"Write the pronoun the other player would use for that same person: usted",a:["yo"],k:"yo",t:"s"},
+    {n:244,p:"Write the pronoun the other player would use for that same person: ustedes",a:["nosotros"],k:"nosotros",t:"s"},
+    {n:245,p:"Write the pronoun the other player would use for that same person: él",a:["él"],k:"él",t:"s"},
+    {n:246,p:"Write the pronoun the other player would use for that same person: yo",a:["tú"],k:"tú",t:"s"},
+    {n:247,p:"Write the pronoun the other player would use for that same person: nosotros",a:["ustedes","vosotros"],k:"ustedes",t:"s"},
+    {n:248,p:"Write the pronoun the other player would use for that same person: ellos",a:["ellos"],k:"ellos",t:"s"},
+    {n:249,p:"Write the pronoun the other player would use for that same person: vosotros",a:["nosotros"],k:"nosotros",t:"s"}
+  ]},
+  {title:"Parte 20: Reading — Un diálogo",ins:"Read the dialogue, then answer each question with a short answer.",passage:["ANA: Hola, Luis. ¿Cómo estás?","LUIS: Estoy cansado. Tengo un examen de historia hoy.","ANA: ¡Yo también! Mi examen es a las dos de la tarde. ¿Y tu examen?","LUIS: Es a las diez de la mañana. Después voy a la biblioteca.","ANA: Yo voy al gimnasio con mi hermana. ¡Buena suerte!","LUIS: Gracias. ¡Hasta luego!"],qs:[
+    {n:250,p:"¿Cómo está Luis?",a:["cansado","está cansado","Luis está cansado"],k:"cansado",t:"s"},
+    {n:251,p:"¿Qué clase es el examen?",a:["historia","de historia","el examen de historia","es de historia","la clase de historia"],k:"historia",t:"s"},
+    {n:252,p:"¿A qué hora es el examen de Ana?",a:["a las dos de la tarde","a las dos","las dos","dos","a las 2","2:00"],k:"a las dos de la tarde",t:"s"},
+    {n:253,p:"¿Adónde va Luis después?",a:["a la biblioteca","la biblioteca","va a la biblioteca","Luis va a la biblioteca"],k:"a la biblioteca",t:"s"},
+    {n:254,p:"¿Con quién va Ana al gimnasio?",a:["con su hermana","con la hermana de Ana","su hermana","con mi hermana","con hermana","con ella"],k:"con su hermana",t:"s"},
+    {n:255,p:"Write in English what “Buena suerte” means.",a:["good luck"],k:"good luck",t:"e"},
+    {n:256,p:"¿Quién tiene el examen primero (first)?",a:["Luis"],k:"Luis",t:"s"},
+    {n:257,p:"Write the verb in the dialogue that means “I have”.",a:["tengo"],k:"tengo",t:"s"}
+  ]}
+]};
+
 const T={
  en:{h1:'Spanish 1 Study Packet: Answer Checker',sub:'Find the matching number from the packet, type the answer, and press Check. Reveal unlocks after 3 attempts.',check:'Check',reveal:'Reveal',jump:'Jump to number',go:'Go',sec:'Section',all:'All sections',reset:'Reset all',conf:'Tap again to confirm',ok:'✓ Correct! Answer: ',ans:'Answer: ',empty:'Type an answer first.',acc:'Close! Check the accent marks and ñ. ',no:'Not yet. ',att:'Attempt {n} of {m}.',rv:' Reveal is now available.',cor:'{n} correct of {t}',rvd:'{n} revealed',lab:'Answer for question '},
  es:{h1:'Paquete de estudio de español 1: Revisar respuestas',sub:'Busca el mismo número del paquete, escribe la respuesta y oprime Revisar. «Mostrar respuesta» se activa después de 3 intentos.',check:'Revisar',reveal:'Mostrar respuesta',jump:'Ir al número',go:'Ir',sec:'Sección',all:'Todas las secciones',reset:'Reiniciar todo',conf:'Toca otra vez para confirmar',ok:'✓ ¡Correcto! Respuesta: ',ans:'Respuesta: ',empty:'Escribe una respuesta primero.',acc:'¡Casi! Revisa los acentos y la ñ. ',no:'Todavía no. ',att:'Intento {n} de {m}.',rv:' Ya se puede mostrar la respuesta.',cor:'{n} correctas de {t}',rvd:'{n} reveladas',lab:'Respuesta para la pregunta '}
 };
 T.es=T.en;
+
 const MAX=3;
-const st={en:{},es:{}},els={en:{},es:{}},boxes={},tot={};
-let cur='en';
+// State and element maps keyed by unique sequential index (0..257) so duplicate #17s never collide
+const st={en:{},es:{}},els={en:[],es:[]},boxes={},tot={},maxNum={};
+let cur='es';
 const $=s=>document.querySelector(s);
 const norm=s=>s.toLowerCase().normalize('NFC').replace(/[¿?¡!.,;:"“”‘’'()]/g,'').replace(/\s+/g,' ').trim();
 const strip=s=>s.replace(/^(to|the|a|an) /,'');
 const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+
 function judge(q,raw){
   let u=norm(raw); if(!u) return 'empty';
   let f=q.a.map(norm);
@@ -97,10 +703,12 @@ function judge(q,raw){
   if(f.map(fold).includes(fold(u))) return 'accent';
   return 'no';
 }
+
 const sel=$('#sec');
 function build(v){
   const L=T[v],S=st[v];
-  const box=document.createElement('div');box.id='list-'+v;boxes[v]=box;tot[v]=0;
+  const box=document.createElement('div');box.id='list-'+v;boxes[v]=box;tot[v]=0;maxNum[v]=0;
+  let idx=0;
   V[v].forEach((s,si)=>{
     const h=document.createElement('div');h.dataset.sec=si;
     const h2=document.createElement('h2');h2.textContent=s.title;
@@ -108,8 +716,11 @@ function build(v){
     h.appendChild(h2);h.appendChild(ip);
     if(s.passage){const p=document.createElement('div');p.className='pass';s.passage.forEach(l=>{const e=document.createElement('p');e.textContent=l;p.appendChild(e)});h.appendChild(p)}
     s.qs.forEach(q=>{
-      tot[v]++;S[q.n]={t:0,s:''};
-      const d=document.createElement('div');d.className='q';d.id=v+'q'+q.n;
+      const qid=idx++;
+      tot[v]++;
+      if(q.n>maxNum[v]) maxNum[v]=q.n;
+      S[qid]={t:0,s:''};
+      const d=document.createElement('div');d.className='q';d.id=v+'q'+qid;d.dataset.num=q.n;
       d.innerHTML='<div class="n"></div><div class="p"></div><div class="row"><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="pri"></button><button class="rv hide"></button></div><div class="fb" aria-live="polite"></div>';
       d.querySelector('.n').textContent=q.n;
       const pe=d.querySelector('.p');pe.textContent=q.p;
@@ -118,7 +729,7 @@ function build(v){
       inp.setAttribute('aria-label',L.lab+q.n);ck.textContent=L.check;rv.textContent=L.reveal;
       const lock=()=>{inp.disabled=true;ck.disabled=true;rv.classList.add('hide')};
       const go=()=>{
-        const X=S[q.n]; if(X.s==='ok'||X.s==='rev') return;
+        const X=S[qid]; if(X.s==='ok'||X.s==='rev') return;
         const r=judge(q,inp.value);
         if(r==='empty'){fb.textContent=L.empty;return}
         X.t++;
@@ -132,25 +743,26 @@ function build(v){
       };
       ck.onclick=go;
       inp.addEventListener('keydown',e=>{if(e.key==='Enter')go()});
-      rv.onclick=()=>{S[q.n].s='rev';d.className='q rev';fb.textContent=L.ans+q.k;inp.value='';lock();upd()};
-      d._reset=()=>{S[q.n]={t:0,s:''};d.className='q';fb.textContent='';inp.value='';inp.disabled=false;ck.disabled=false;rv.classList.add('hide')};
-      els[v][q.n]=d;h.appendChild(d);
+      rv.onclick=()=>{S[qid].s='rev';d.className='q rev';fb.textContent=L.ans+q.k;inp.value='';lock();upd()};
+      d._reset=()=>{S[qid]={t:0,s:''};d.className='q';fb.textContent='';inp.value='';inp.disabled=false;ck.disabled=false;rv.classList.add('hide')};
+      els[v].push(d);h.appendChild(d);
     });
     box.appendChild(h);
   });
   $('#list').appendChild(box);
 }
+
 function upd(){
   const L=T[cur],v=Object.values(st[cur]),ok=v.filter(x=>x.s==='ok').length,rv=v.filter(x=>x.s==='rev').length;
   $('#st').textContent=L.cor.replace('{n}',ok).replace('{t}',tot[cur]);
   $('#st2').textContent=rv?L.rvd.replace('{n}',rv):'';
   $('#pb').style.width=(ok*100/tot[cur])+'%';
 }
+
 function setV(v){
   cur=v;const L=T[v];
-  
   $('#h1').textContent=L.h1;$('#sub').textContent=L.sub;$('#lj').textContent=L.jump;$('#jb').textContent=L.go;$('#ls').textContent=L.sec;$('#rs').textContent=L.reset;
-  $('#jn').max=tot[v];
+  $('#jn').max=maxNum[v];
   sel.innerHTML='<option value="all">'+L.all+'</option>'+V[v].map((s,i)=>'<option value="'+i+'"></option>').join('');
   [...sel.options].slice(1).forEach((o,i)=>o.textContent=V[v][i].title);
   Object.keys(boxes).forEach(k=>boxes[k].classList.toggle('hide',k!==v));
@@ -159,16 +771,22 @@ function setV(v){
   upd();
   if(typeof pracSync==='function')pracSync();
 }
+
 sel.onchange=()=>{[...boxes[cur].children].forEach(c=>c.classList.toggle('hide',sel.value!=='all'&&c.dataset.sec!==sel.value))};
+
 function jump(){
-  const n=parseInt($('#jn').value,10); if(!(n>=1&&n<=tot[cur])) return;
+  const n=parseInt($('#jn').value,10); if(!(n>=1&&n<=maxNum[cur])) return;
   sel.value='all';sel.onchange();
-  const e=els[cur][n];e.scrollIntoView({block:'center'});e.querySelector('input').focus();
+  const e=els[cur].find(d=>Number(d.dataset.num)===n);
+  if(e){e.scrollIntoView({block:'center'});e.querySelector('input').focus();}
 }
+
 $('#jb').onclick=jump;$('#jn').addEventListener('keydown',e=>{if(e.key==='Enter')jump()});
 $('#rs').onclick=()=>{const b=$('#rs');if(!b.dataset.c){b.dataset.c=1;b.textContent=T[cur].conf;setTimeout(()=>{delete b.dataset.c;b.textContent=T[cur].reset},3000);return}
-  Object.values(els[cur]).forEach(d=>d._reset());delete b.dataset.c;b.textContent=T[cur].reset;upd()};
+  els[cur].forEach(d=>d._reset());delete b.dataset.c;b.textContent=T[cur].reset;upd()};
 document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>setV(b.dataset.v));
+
+// Practice mode helpers and random generators (Part 8 numbers 1-999 & Parts 11-13 conjugations)
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
 const rnd=n=>Math.random()*n|0,pick=a=>a[rnd(a.length)];
 function shuf(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -300,7 +918,7 @@ document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
   if(b.dataset.m==='prac'&&!PS)renderSetup();
 });
 
-build('en');build('es');setV('en');
+build('en');build('es');setV('es');
 </script>
 </body>
 </html>
